@@ -26,6 +26,17 @@ for r in rows:
     if r.get('image_full') and photo(r['image_full'],f'{OUT}/ph/{sl}.webp',373): ph=f'ph/{sl}.webp'
     cc,cb=country(b) if b else ('Unknown',''); ro=role(b) if b else 'Speaker'
     S.append({'n':n,'b':short(b),'f':b,'y':ys,'pre':[y for y in ys if y!=NOW],'first':1 if ys==[NOW] else 0,'g':gender(b) if b else 'u','t':'Speakers','p':0,'r':0,'a':'','l':'','s':talks(n),'u':sl,'bk':[],'lg':[],'le':'','role':ro,'nonauth':0 if ro in('Author','Poet') else 1,'cc':cc,'cb':cb,'dia':0,'city':'Chennai','ph':ph})
+# Ages: birth dates checked by hand on English Wikipedia/Wikidata (a match is kept only when the article is clearly the same person and both agree).
+import datetime
+M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']; T=datetime.date.today()
+AG=json.load(open(os.path.join(os.path.dirname(__file__),'history_src','lfl_ages.json'),encoding='utf8'))
+for o in S:
+    x=AG.get(o['n'])
+    if not x: continue
+    b=x['born']; o['src']=x['src']
+    if len(b)==4: o['a']=f'Born {b} (about {T.year-int(b)})'; o['ag']=1
+    else:
+        d=datetime.date.fromisoformat(b); o['a']=f'Born {d.day} {M[d.month-1]} {d.year} ({T.year-d.year-((T.month,T.day)<(d.month,d.day))})'
 S.sort(key=lambda o:o['n'].lower()); json.dump(S,open(OUT+'/data.json','w',encoding='utf8'),ensure_ascii=False)
 P=Past('lfl')
 for r in sorted(rows,key=lambda r:-r['year']):  # newest bio and photo first
