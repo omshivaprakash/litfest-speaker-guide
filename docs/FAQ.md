@@ -98,3 +98,6 @@ See [Maintaining](MAINTAINING.md).
 
 **How do I know it isn't broken?**
 Tests open every festival, tab and window on a phone and a laptop on every change, and a data check confirms every photo, logo and date. See [How it works](HOW-IT-WORKS.md).
+
+## Do the book links earn money?
+Yes. Book links search Amazon.in for the title and author and carry the site's Amazon Associates tag (`techfiz0a-21`, set in `index.html` as `AMZ_TAG`). A purchase can pay the site a small commission at no extra cost to the buyer, which helps keep the guide running. Every place that shows a buy link also shows the line "As an Amazon Associate I earn from qualifying purchases", and the About window explains it. The links are marked `rel="sponsored nofollow noopener"`. The guide never shows Amazon prices or availability. The dataset (CC BY 4.0) contains no affiliate links.
