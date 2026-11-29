@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T10:34Z",
+ "checked": "2026-11-29T10:35Z",
  "festivals": {
   "mlf": {
    "name": "Mysuru",
@@ -45,18 +45,16 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 252,
-   "previous": 251,
+   "count": 253,
+   "previous": 252,
    "added": [
-    "Mallika Ravikumar",
-    "Meera Venkatesan"
+    "Disha Ahluwalia"
    ],
-   "removed": [
-    "Vishnupriya Hathwar"
-   ],
+   "removed": [],
    "status": "changed",
    "not_in_app": [
     "Adarsh Shenoy",
+    "Disha Ahluwalia",
     "Mallika Ravikumar",
     "Manasi Prasad",
     "Meera Venkatesan",
@@ -86,11 +84,11 @@
   },
   "hlf": {
    "name": "HLF",
-   "count": 141,
+   "count": 16,
    "previous": 141,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 16 names (was 141); snapshot kept",
    "not_in_app": [
     "Nabina Das",
     "Nisha Mathew",
@@ -138,13 +136,16 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 66,
+   "count": 67,
    "previous": 66,
-   "added": [],
+   "added": [
+    "Tasneem Khan"
+   ],
    "removed": [],
-   "status": "ok",
+   "status": "changed",
    "not_in_app": [
-    "Himangini Rathore Hooja"
+    "Himangini Rathore Hooja",
+    "Tasneem Khan"
    ]
   },
   "klm": {
