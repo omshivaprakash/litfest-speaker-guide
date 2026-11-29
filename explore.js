@@ -176,7 +176,7 @@ if(b&&b.dataset.prv){X.prv=b.dataset.prv;if(b.dataset.prv!=='art'){X.pfi='';X.pt
 if(b&&(b.dataset.pfi||b.dataset.pto||b.dataset.pou||b.dataset.pcl!==undefined)){if(b.dataset.pcl!==undefined){X.pfi=X.pto=X.pou=''}else{X.pfi=b.dataset.pfi||X.pfi||'';X.pto=b.dataset.pto||X.pto||'';X.pou=b.dataset.pou||X.pou||''}X.prv='art';X.pg=0;draw();return}
 if(b&&b.dataset.go){location.href='?f='+b.dataset.go;return}
 if(b&&b.dataset.cp){try{navigator.clipboard.writeText(X.copy||'');b.textContent='Copied'}catch(er){b.textContent='Copy not allowed'}return}
-if(b&&b.dataset.b!==undefined){var bk=X.books[+b.dataset.b];q('exd').innerHTML=(bk.c?'<img src="'+esc(bk.f.base+bk.c)+'" alt="">':'')+'<div><b>'+esc(bk.t)+'</b><br><span>'+esc(bk.a)+'</span><br><span class="exfn">'+fl(bk.f.id)+esc(bk.f.name)+'</span><br>'+buy(bk.t,bk.a)+'<br><span class="exnm">'+esc(disc)+'</span></div>';return}
+if(b&&b.dataset.b!==undefined){var bk=X.books[+b.dataset.b];q('exd').innerHTML=(bk.c?'<img src="'+esc(bk.f.base+bk.c)+'" alt="">':'')+'<div><b>'+esc(bk.t)+'</b><br><span>'+esc(bk.a)+'</span><br><span class="exfn">'+fl(bk.f.id)+esc(bk.f.name)+'</span><br>'+buy(bk.t,bk.a,'','','',bk.f.id)+'<br><span class="exnm">'+esc(disc)+'</span></div>';return}
 var ksr=e.target.closest('.axr[data-ks]');if(ksr&&X.tab==='kids'){X.ks=ksr.dataset.ks;X.pg=0;draw();return}
 var up=e.target.closest('[data-open]');if(up&&up.dataset.open&&(X.tab==='soon'||X.tab==='mine')){location.href='?f='+up.dataset.open;return}
 var pz=e.target.closest('[data-pz]');if(pz&&pz.dataset.pz){X.prize=pz.dataset.pz;X.pg=0;draw();return}
