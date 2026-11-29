@@ -31,8 +31,14 @@ def authors(name):
         if norm(a.get('name',''))==nk or (nk in [norm(x) for x in names] and len(nk.split())>=2): out.append(a)
     return out
 def works(key):
-    d=call('https://openlibrary.org/search.json?'+urllib.parse.urlencode({'author':key,'fields':'title,first_publish_year,language,edition_count,key','limit':600}),'w_'+key)
+    d=call('https://openlibrary.org/search.json?'+urllib.parse.urlencode({'author':key,'fields':'title,first_publish_year,language,edition_count,key,isbn','limit':600}),'w2_'+key)
     return (d or {}).get('docs',[])
+def isbn(w):
+    """One ISBN-13 for the work (prefer 978/979), '' if none. Used to make exact Amazon.in searches."""
+    c=[re.sub(r'[^0-9X]','',x or '') for x in (w.get('isbn') or [])]
+    for x in c:
+        if len(x)==13 and x[:3] in('978','979'): return x
+    return ''
 def known(o): return {tkey(b['t']) for b in (o.get('bk') or [])}
 def one(o):
     nk=norm(o['n'])
@@ -53,7 +59,7 @@ def one(o):
     for a,ws,_ in ok:
         for w in sorted(ws,key=lambda x:-(x.get('edition_count') or 0)):
             k=tkey(w['title'])
-            if k and k not in seen: seen[k]=[w['title'],w.get('first_publish_year') or 0,' '.join(w.get('language') or [])]
+            if k and k not in seen: seen[k]=[w['title'],w.get('first_publish_year') or 0,' '.join(w.get('language') or []),isbn(w)]
     L=list(seen.values())
     return {'m':m,'ol':[a['key'] for a,_,_ in ok],'n':len(L),'w':L[:250]}
 def festival(fid):
