@@ -31,14 +31,34 @@ def authors(name):
         if norm(a.get('name',''))==nk or (nk in [norm(x) for x in names] and len(nk.split())>=2): out.append(a)
     return out
 def works(key):
-    d=call('https://openlibrary.org/search.json?'+urllib.parse.urlencode({'author':key,'fields':'title,first_publish_year,language,edition_count,key,isbn','limit':600}),'w2_'+key)
+    d=call('https://openlibrary.org/search.json?'+urllib.parse.urlencode({'author':key,'fields':'title,first_publish_year,language,edition_count,key,isbn,publisher','limit':600}),'w3_'+key)
     return (d or {}).get('docs',[])
+def to13(s):
+    s=re.sub(r'[^0-9X]','',(s or '').upper())
+    if len(s)==13 and s[:3] in('978','979'): return s
+    if len(s)==10 and s[:9].isdigit():
+        b='978'+s[:9]; c=(10-sum(int(d)*(3 if i%2 else 1) for i,d in enumerate(b))%10)%10; return b+str(c)
+    return ''
 def isbn(w):
     """One ISBN-13 for the work (prefer 978/979), '' if none. Used to make exact Amazon.in searches."""
-    c=[re.sub(r'[^0-9X]','',x or '') for x in (w.get('isbn') or [])]
-    for x in c:
-        if len(x)==13 and x[:3] in('978','979'): return x
-    return ''
+    c=[to13(x) for x in (w.get('isbn') or [])]
+    return next((x for x in c if x),'')
+def editions(wkey):
+    """ISBN-13 and publisher from the work's editions, for works whose search record has no ISBN."""
+    d=call('https://openlibrary.org'+wkey+'/editions.json?limit=40','e_'+wkey.strip('/').replace('/','_'))
+    isb=pub=''
+    for e in (d or {}).get('entries',[]):
+        for x in (e.get('isbn_13') or [])+(e.get('isbn_10') or []):
+            x=to13(x)
+            if x and not isb: isb=x
+        if not pub and e.get('publishers'): pub=e['publishers'][0]
+        if isb and pub: break
+    return isb,pub
+def detail(w):
+    i=isbn(w); pub=(w.get('publisher') or [''])[0]
+    if not i and w.get('key'):
+        i2,p2=editions(w['key']); i=i2; pub=pub or p2
+    return [w['title'],w.get('first_publish_year') or 0,' '.join(w.get('language') or []),i,pub[:60]]
 def known(o): return {tkey(b['t']) for b in (o.get('bk') or [])}
 def one(o):
     nk=norm(o['n'])
@@ -59,7 +79,7 @@ def one(o):
     for a,ws,_ in ok:
         for w in sorted(ws,key=lambda x:-(x.get('edition_count') or 0)):
             k=tkey(w['title'])
-            if k and k not in seen: seen[k]=[w['title'],w.get('first_publish_year') or 0,' '.join(w.get('language') or []),isbn(w)]
+            if k and k not in seen: seen[k]=detail(w)
     L=list(seen.values())
     return {'m':m,'ol':[a['key'] for a,_,_ in ok],'n':len(L),'w':L[:250]}
 def festival(fid):
