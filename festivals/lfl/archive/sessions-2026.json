@@ -1,0 +1,164 @@
+[
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "9.30 am - 9.45 am",
+  "title": "Inauguration",
+  "description": "",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "9.50 am - 10.40 am",
+  "title": "Why The Constitution Matters",
+  "description": "Former Chief Justice of India D.Y. Chandrachud in conversation with N. Ravi",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "10.45 am - 11.35 am",
+  "title": "The Undying Light: A Personal History of Independent India",
+  "description": "Gopalkrishna Gandhi in conversation with David Davidar",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "11.35 am - 11.45 am",
+  "title": "BREAK",
+  "description": "",
+  "is_break": true
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "11.45 am - 12.35 pm",
+  "title": "The Meaning of (Almost) All Things",
+  "description": "A.C. Grayling in conversation with Chandan Gowda",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "12.40 pm - 1.30 pm",
+  "title": "Skewed Perception: Fighting Bias in Journalism",
+  "description": "N. Ram, Rukmini S., and Samanth Subramanian in conversation with Vargese K. George",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "1.30 pm - 2.00 pm",
+  "title": "BREAK",
+  "description": "",
+  "is_break": true
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "2.00 pm - 3.00 pm",
+  "title": "Unquiet Minds: A Generation in Crisis",
+  "description": "Conversations on building a better world for our children — Amit Bhatt, Avira Bhatt, and Shelja Sen in conversation with Harishka Kaul Bhattacharya",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 18, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "9.30 am - 9.45 am",
+  "title": "Inauguration",
+  "description": "",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 18, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "9.50 am - 10.40 am",
+  "title": "Why The Constitution Matters",
+  "description": "Former Chief Justice of India D.Y. Chandrachud in conversation with N. Ravi",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 18, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "10.45 am – 11.35 am",
+  "title": "The Undying Light: A Personal History of Independent India",
+  "description": "Gopalkrishna Gandhi in conversation with David Davidar",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 18, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "11.35 am – 11.45 am",
+  "title": "BREAK",
+  "description": "",
+  "is_break": true
+ },
+ {
+  "year": 2026,
+  "date": "January 18, 2026",
+  "venue": "Sir Mutha Concert Hall",
+  "time": "11.45 am – 12.35 pm",
+  "title": "The Meaning of (Almost) All Things",
+  "description": "",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "The Hindu Pavilion",
+  "time": "10.00 am – 10.45 am",
+  "title": "The Future of Ideas",
+  "description": "A conversation about culture and creativity",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "The Hindu Pavilion",
+  "time": "11.00 am – 11.45 am",
+  "title": "Voices of a New India",
+  "description": "",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 17, 2026",
+  "venue": "The Hindu Pavilion",
+  "time": "11.45 am – 12.00 pm",
+  "title": "BREAK",
+  "description": "",
+  "is_break": true
+ },
+ {
+  "year": 2026,
+  "date": "January 18, 2026",
+  "venue": "The Hindu Pavilion",
+  "time": "10.00 am – 10.45 am",
+  "title": "Ideas That Shape Us",
+  "description": "",
+  "is_break": false
+ },
+ {
+  "year": 2026,
+  "date": "January 18, 2026",
+  "venue": "The Hindu Pavilion",
+  "time": "11.00 am – 11.45 am",
+  "title": "Conversations Across Generations",
+  "description": "",
+  "is_break": false
+ }
+]
