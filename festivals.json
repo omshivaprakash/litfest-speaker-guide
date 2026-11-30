@@ -507,6 +507,26 @@
    "works": 1
   },
   {
+   "status": "soon",
+   "why": {},
+   "id": "nudisiri",
+   "name": "Alva's Nudisiri Virasat (Moodubidire)",
+   "short": "Nudisiri",
+   "ab": "NUD",
+   "year": 2027,
+   "dates": "6–10 Jan 2027",
+   "venue": "Vidyagiri, Moodubidire",
+   "url": "https://nudisiri.alvas.org/",
+   "state": "Karnataka",
+   "country": "India",
+   "city": "Moodubidire",
+   "start": "2027-01-06",
+   "end": "2027-01-10",
+   "base": "festivals/nudisiri/",
+   "logo": "festivals/nudisiri/logo.png",
+   "note": "The 16th Alva's Nudisiri (7–9 Jan) and the 31st Alva's Virasat (6–10 Jan), a five-day gathering of Kannada literature, arts and culture organised by Alva's Education Foundation. The official site gives dates and registration; no speaker list is published yet, so this page will fill in when it is."
+  },
+  {
    "id": "aim",
    "status": "live",
    "name": "AIM Literary Festival (Author In Me, London)",
