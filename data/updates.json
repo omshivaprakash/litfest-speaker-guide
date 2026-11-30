@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T10:01Z",
+ "checked": "2026-11-30T11:47Z",
  "festivals": {
   "mlf": {
    "name": "Mysuru",
@@ -57,11 +57,13 @@
   },
   "hlf": {
    "name": "HLF",
-   "count": 141,
+   "count": 140,
    "previous": 141,
    "added": [],
-   "removed": [],
-   "status": "ok",
+   "removed": [
+    "Lakshmi Reddy. R"
+   ],
+   "status": "changed",
    "not_in_app": []
   },
   "klf": {
@@ -75,11 +77,11 @@
   },
   "mbifl": {
    "name": "MBIFL",
-   "count": 6,
+   "count": 0,
    "previous": 6,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 6); snapshot kept",
    "not_in_app": []
   },
   "wlf": {
