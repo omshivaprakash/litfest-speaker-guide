@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T10:35Z",
+ "checked": "2026-11-30T10:01Z",
  "festivals": {
   "mlf": {
    "name": "Mysuru",
@@ -17,13 +17,7 @@
    "added": [],
    "removed": [],
    "status": "ok",
-   "not_in_app": [
-    "Deepshikha Chandra",
-    "Devraj Tripathi",
-    "Mahua Tripathi",
-    "Nimrat Kaur",
-    "Smita Mishra"
-   ]
+   "not_in_app": []
   },
   "ailf": {
    "name": "Ahmedabad",
@@ -46,26 +40,11 @@
   "blf": {
    "name": "BLF",
    "count": 253,
-   "previous": 252,
-   "added": [
-    "Disha Ahluwalia"
-   ],
+   "previous": 253,
+   "added": [],
    "removed": [],
-   "status": "changed",
-   "not_in_app": [
-    "Adarsh Shenoy",
-    "Disha Ahluwalia",
-    "Mallika Ravikumar",
-    "Manasi Prasad",
-    "Meera Venkatesan",
-    "Nancy Raj",
-    "Pradeep Chakravarthy",
-    "Radhika Joshi",
-    "Sharada Satrasala",
-    "Shree Sauparnika V",
-    "Soorya Upadhyaya",
-    "Tessy Thomas"
-   ]
+   "status": "ok",
+   "not_in_app": []
   },
   "jlf": {
    "name": "JLF",
@@ -74,29 +53,16 @@
    "added": [],
    "removed": [],
    "status": "ok",
-   "not_in_app": [
-    "Geetanjali Vikram Kirloskar",
-    "Jamie Andrews",
-    "Justice Madan Lokur",
-    "Suresh Narayanan",
-    "Tara Menon"
-   ]
+   "not_in_app": []
   },
   "hlf": {
    "name": "HLF",
-   "count": 16,
+   "count": 141,
    "previous": 141,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 16 names (was 141); snapshot kept",
-   "not_in_app": [
-    "Nabina Das",
-    "Nisha Mathew",
-    "Rithika Fernandes",
-    "Sneha Banerjee",
-    "Srirupa Chatterjee",
-    "Sushmita Banerji"
-   ]
+   "status": "ok",
+   "not_in_app": []
   },
   "klf": {
    "name": "KLF",
@@ -109,11 +75,11 @@
   },
   "mbifl": {
    "name": "MBIFL",
-   "count": 0,
+   "count": 6,
    "previous": 6,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 6); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "wlf": {
@@ -137,16 +103,11 @@
   "bplf": {
    "name": "Bhopal",
    "count": 67,
-   "previous": 66,
-   "added": [
-    "Tasneem Khan"
-   ],
+   "previous": 67,
+   "added": [],
    "removed": [],
-   "status": "changed",
-   "not_in_app": [
-    "Himangini Rathore Hooja",
-    "Tasneem Khan"
-   ]
+   "status": "ok",
+   "not_in_app": []
   },
   "klm": {
    "name": "KLM",

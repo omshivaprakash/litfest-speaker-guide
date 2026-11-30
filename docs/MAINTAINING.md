@@ -113,3 +113,6 @@ The tests fail if any page scrolls where it should not, any script errors, any f
 - **Bot commits:** the daily check commits as "litfest-check".
 - **Git history:** old JPEGs were removed from history once to keep the clone small. Avoid committing large uncompressed images.
 - **Hosting:** GitHub Pages, branch `main`, folder `/ (root)`.
+
+### Refreshing a festival without losing enrichments
+Builders rewrite a festival's folder, which would drop books, ages, picks and bio books. Use `python3 tools/merge_new_speakers.py <id> <builder command>` instead: it runs the builder, keeps the old folder, and appends only speakers that are new (with photos) plus the rebuilt history and stats. For the Bangalore Literature Festival use `tools/add_blf_new.py` (new speakers from the current speakers page) and `tools/add_blf_sessions.py` (2026 sessions from the schedule page). Then run `build_works.py`, `build_index.py`, `build_languages.py`, `build_home_stats.py`, `check_updates.py` and `validate.py`.
