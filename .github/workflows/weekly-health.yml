@@ -1,0 +1,34 @@
+name: weekly-health
+# Every Monday: are the official sites and press links still working, is the live site up, and which festivals need new dates?
+# Opens (or updates) one issue labelled "health" only when something is wrong.
+on:
+  schedule:
+    - cron: '15 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/check_links.py
+      - name: Festivals that need attention
+        run: python3 tools/check_dates.py > data/dates-report.txt || true
+      - name: Report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -qE "BROKEN|PROBLEM" data/link-report.md; then
+            { echo "Weekly health check $(date -u +%F)"; echo; cat data/link-report.md; echo; echo "Festival dates that need attention:"; echo '```'; cat data/dates-report.txt; echo '```'; } > /tmp/body.md
+            gh label create health --color D93F0B --description "Weekly health check findings" 2>/dev/null || true
+            N=$(gh issue list --state open --label health --json number --jq '.[0].number' || true)
+            if [ -n "$N" ]; then gh issue comment "$N" --body-file /tmp/body.md; else gh issue create --title "Weekly health check: something is broken" --label health --body-file /tmp/body.md; fi
+          else
+            echo "All good."
+          fi
