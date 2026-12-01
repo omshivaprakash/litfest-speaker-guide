@@ -1,0 +1,53 @@
+name: books-enrich
+# Fills in ISBN, publisher, year and covers for books from Google Books, a little every night (the free quota is about 1,000 calls a day).
+# Needs a repository secret GOOGLE_BOOKS_KEY (a Google Books API key). Without it the job does nothing. Answers are cached between runs,
+# so every night continues where the last one stopped.
+on:
+  schedule:
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GBKEY: ${{ secrets.GOOGLE_BOOKS_KEY }}
+    steps:
+      - name: Skip when no key is set
+        if: env.GBKEY == ''
+        run: echo "No GOOGLE_BOOKS_KEY secret; nothing to do."
+      - uses: actions/checkout@v4
+        if: env.GBKEY != ''
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        if: env.GBKEY != ''
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        if: env.GBKEY != ''
+        with:
+          node-version: 20
+      - name: Restore cached Google Books answers
+        if: env.GBKEY != ''
+        uses: actions/cache@v4
+        with:
+          path: /tmp/gbcache
+          key: gbcache-${{ github.run_id }}
+          restore-keys: gbcache-
+      - name: Look up books
+        if: env.GBKEY != ''
+        run: |
+          pip install pillow
+          python3 tools/add_gbooks.py --max 850 B C
+          python3 tools/build_home_stats.py
+          python3 tools/stamp.py
+      - name: Publish through the safety gate
+        if: env.GBKEY != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash tools/ci_gate.sh "Books - ISBNs, publishers and covers from Google Books $(date -u +%F)"

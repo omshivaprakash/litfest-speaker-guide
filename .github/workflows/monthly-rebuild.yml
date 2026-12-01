@@ -1,0 +1,30 @@
+name: monthly-rebuild
+# Rebuilds the tables derived from the festival data (prize effect, translators, children's strands, languages, home totals, combined history,
+# CLF press list) on the 1st of each month, then publishes through the same safety gate as the daily refresh.
+on:
+  schedule:
+    - cron: '10 3 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: pip install pillow
+      - run: python3 tools/rebuild_derived.py
+      - name: Publish through the safety gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/ci_gate.sh "Monthly rebuild of derived tables $(date -u +%F)"

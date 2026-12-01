@@ -129,3 +129,18 @@ Two workflows run by themselves every day; nothing needs to be installed or paid
 
 ### Festival suggestions
 The home page's "＋ Suggest a festival" pill and the About window open GitHub's issue form `.github/ISSUE_TEMPLATE/new-festival.yml` (label `new-festival`). The `new-festival-issue` workflow thanks the person on the issue. To handle one: open the official page they give, confirm the dates there, add the festival with `tools/add_regional_festivals.py` (copy an entry; dates only from the organisers' page, otherwise mark it work in progress), run `tools/add_coords.py`, validate and push, then close the issue with a link to the festival.
+
+### Everything that runs by itself
+| When | Workflow | What it does |
+|---|---|---|
+| every day 02:23 UTC | `daily-check` | compares live speaker lists with the last snapshot; opens an issue when one changed |
+| every day 03:47 | `daily-refresh` | adds new speakers, sets event dates from official pages, rebuilds totals; publishes only after validation and browser tests |
+| every day 04:30 | `books-enrich` | ISBNs, publishers and covers from Google Books (needs the `GOOGLE_BOOKS_KEY` secret; does nothing without it) |
+| every Monday 05:15 | `weekly-health` | checks official-site and press links and that the live site is up; opens an issue labelled `health` only when something is broken |
+| 1st of the month 03:10 | `monthly-rebuild` | rebuilds prize effect, translators, children's strands, languages, home totals and combined history |
+| 1st of the month 03:41 | `release-data` | publishes a new dated open-data version when the data changed |
+| every push | `check` | validates the data and runs the browser tests |
+| every new festival suggestion | `new-festival-issue` | thanks the person and explains the next step |
+| every week | Dependabot | proposes updates to the GitHub Actions versions the workflows use |
+`tools/ci_gate.sh` is the shared safety gate: validate, run the browser tests, then publish to `main`, or open a pull request if anything fails.
+To switch on the nightly books job: Settings, Secrets and variables, Actions, New repository secret, name `GOOGLE_BOOKS_KEY`, value a Google Books API key (restrict the key to the Books API in Google Cloud).
