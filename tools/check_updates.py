@@ -104,7 +104,11 @@ def p_mlf():
     return out
 def p_shillong():
     h=get('https://shillonglitfest.com/speakers'); return [clean(n) for n in re.findall(r'aria-label="Read the bio of ([^"]+)"',h)]
-PROBES={'mlf':p_mlf,'koshala':p_koshala,'ailf':p_ailf,'shillong':p_shillong,'blf':p_blf,'jlf':p_jlf,'hlf':p_hlf,'klf':p_klf,'mbifl':p_mbifl,'wlf':p_wlf,'nlf':p_nlf,'bplf':p_bplf,'klm':p_klm,'tll':p_tll,'bpf':p_bpf,'galf':p_galf,'ddlf':p_ddlf,'klf2':p_klf2,'hayww':p_hayww}
+def p_clf():
+    h=get('https://www.clfliterati.com/speakers'); m=re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>',h,re.S)
+    try: return [clean(s['name']) for s in json.loads(m.group(1))['props']['pageProps']['sourceData']['2026']]
+    except Exception: return []
+PROBES={'clf':p_clf,'mlf':p_mlf,'koshala':p_koshala,'ailf':p_ailf,'shillong':p_shillong,'blf':p_blf,'jlf':p_jlf,'hlf':p_hlf,'klf':p_klf,'mbifl':p_mbifl,'wlf':p_wlf,'nlf':p_nlf,'bplf':p_bplf,'klm':p_klm,'tll':p_tll,'bpf':p_bpf,'galf':p_galf,'ddlf':p_ddlf,'klf2':p_klf2,'hayww':p_hayww}
 def main():
     os.makedirs(R+'/data/snapshots',exist_ok=True); F={f['id']:f for f in json.load(open(R+'/festivals.json',encoding='utf8'))['festivals']}
     cm=R+'/data/last-changes.md'
