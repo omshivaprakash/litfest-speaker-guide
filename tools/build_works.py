@@ -31,7 +31,7 @@ def authors(name):
         if norm(a.get('name',''))==nk or (nk in [norm(x) for x in names] and len(nk.split())>=2): out.append(a)
     return out
 def works(key):
-    d=call('https://openlibrary.org/search.json?'+urllib.parse.urlencode({'author':key,'fields':'title,first_publish_year,language,edition_count,key,isbn,publisher','limit':600}),'w3_'+key)
+    d=call('https://openlibrary.org/search.json?'+urllib.parse.urlencode({'author':key,'fields':'title,first_publish_year,language,edition_count,key,isbn,publisher,cover_i','limit':600}),'w4_'+key)
     return (d or {}).get('docs',[])
 def to13(s):
     s=re.sub(r'[^0-9X]','',(s or '').upper())
@@ -58,7 +58,7 @@ def detail(w):
     i=isbn(w); pub=(w.get('publisher') or [''])[0]
     if not i and w.get('key'):
         i2,p2=editions(w['key']); i=i2; pub=pub or p2
-    return [w['title'],w.get('first_publish_year') or 0,' '.join(w.get('language') or []),i,pub[:60]]
+    return [w['title'],w.get('first_publish_year') or 0,' '.join(w.get('language') or []),i,pub[:60],w.get('cover_i') or 0]
 def known(o): return {tkey(b['t']) for b in (o.get('bk') or [])}
 def one(o):
     nk=norm(o['n'])
