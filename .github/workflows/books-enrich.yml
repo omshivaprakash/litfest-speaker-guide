@@ -33,7 +33,7 @@ jobs:
           node-version: 20
       - name: Restore cached Google Books answers
         if: env.GBKEY != ''
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: /tmp/gbcache
           key: gbcache-${{ github.run_id }}
