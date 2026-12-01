@@ -34,7 +34,9 @@
    "state": "Karnataka",
    "country": "India",
    "city": "Bengaluru",
-   "works": 1
+   "works": 1,
+   "lat": 12.97,
+   "lon": 77.59
   },
   {
    "id": "sjm",
@@ -54,7 +56,9 @@
    "end": "2026-11-29",
    "state": "Karnataka",
    "country": "India",
-   "city": "Bengaluru"
+   "city": "Bengaluru",
+   "lat": 12.97,
+   "lon": 77.59
   },
   {
    "id": "jn",
@@ -75,7 +79,9 @@
    "end": "2026-11-29",
    "state": "Karnataka",
    "country": "India",
-   "city": "Mangaluru"
+   "city": "Mangaluru",
+   "lat": 12.91,
+   "lon": 74.86
   },
   {
    "id": "jsw",
@@ -97,7 +103,9 @@
    "end": "2026-11-29",
    "state": "Karnataka",
    "country": "India",
-   "city": "Toranagallu"
+   "city": "Toranagallu",
+   "lat": 15.17,
+   "lon": 76.65
   },
   {
    "id": "tll",
@@ -128,7 +136,9 @@
    "state": "Maharashtra",
    "country": "India",
    "city": "Mumbai",
-   "works": 1
+   "works": 1,
+   "lat": 19.08,
+   "lon": 72.88
   },
   {
    "id": "klm",
@@ -160,7 +170,9 @@
    "state": "West Bengal",
    "country": "India",
    "city": "Kolkata",
-   "works": 1
+   "works": 1,
+   "lat": 22.57,
+   "lon": 88.36
   },
   {
    "id": "ddlf",
@@ -189,7 +201,9 @@
    "state": "Uttarakhand",
    "country": "India",
    "city": "Dehradun",
-   "works": 1
+   "works": 1,
+   "lat": 30.32,
+   "lon": 78.03
   },
   {
    "id": "galf",
@@ -221,7 +235,9 @@
    "state": "Goa",
    "country": "India",
    "city": "Dona Paula",
-   "works": 1
+   "works": 1,
+   "lat": 15.46,
+   "lon": 73.8
   },
   {
    "id": "klf2",
@@ -252,7 +268,9 @@
    "state": "Odisha",
    "country": "India",
    "city": "Bhubaneswar",
-   "works": 1
+   "works": 1,
+   "lat": 20.3,
+   "lon": 85.82
   },
   {
    "id": "nlf",
@@ -290,7 +308,9 @@
    "state": "Karnataka",
    "country": "India",
    "city": "Bengaluru",
-   "works": 1
+   "works": 1,
+   "lat": 12.97,
+   "lon": 77.59
   },
   {
    "id": "bpf",
@@ -328,7 +348,9 @@
    "state": "Karnataka",
    "country": "India",
    "city": "Bengaluru",
-   "works": 1
+   "works": 1,
+   "lat": 12.97,
+   "lon": 77.59
   },
   {
    "id": "klf",
@@ -358,7 +380,9 @@
    "state": "Kerala",
    "country": "India",
    "city": "Kozhikode",
-   "works": 1
+   "works": 1,
+   "lat": 11.25,
+   "lon": 75.78
   },
   {
    "id": "bbl",
@@ -380,7 +404,9 @@
    "end": "2026-08-23",
    "state": "Karnataka",
    "country": "India",
-   "city": "Bengaluru"
+   "city": "Bengaluru",
+   "lat": 12.97,
+   "lon": 77.59
   },
   {
    "id": "hlf",
@@ -407,7 +433,9 @@
    "state": "Telangana",
    "country": "India",
    "city": "Hyderabad",
-   "works": 1
+   "works": 1,
+   "lat": 17.39,
+   "lon": 78.49
   },
   {
    "id": "jlf",
@@ -433,7 +461,9 @@
    "state": "Rajasthan",
    "country": "India",
    "city": "Jaipur",
-   "works": 1
+   "works": 1,
+   "lat": 26.91,
+   "lon": 75.79
   },
   {
    "id": "bplf",
@@ -470,7 +500,9 @@
    "state": "Madhya Pradesh",
    "country": "India",
    "city": "Bhopal",
-   "works": 1
+   "works": 1,
+   "lat": 23.26,
+   "lon": 77.41
   },
   {
    "id": "mlf",
@@ -504,7 +536,9 @@
    "state": "Karnataka",
    "country": "India",
    "city": "Mysuru",
-   "works": 1
+   "works": 1,
+   "lat": 12.3,
+   "lon": 76.64
   },
   {
    "status": "soon",
@@ -524,7 +558,9 @@
    "end": "2027-01-10",
    "base": "festivals/nudisiri/",
    "logo": "festivals/nudisiri/logo.png",
-   "note": "The 16th Alva's Nudisiri (7–9 Jan) and the 31st Alva's Virasat (6–10 Jan), a five-day gathering of Kannada literature, arts and culture organised by Alva's Education Foundation. The official site gives dates and registration; no speaker list is published yet, so this page will fill in when it is."
+   "note": "The 16th Alva's Nudisiri (7–9 Jan) and the 31st Alva's Virasat (6–10 Jan), a five-day gathering of Kannada literature, arts and culture organised by Alva's Education Foundation. The official site gives dates and registration; no speaker list is published yet, so this page will fill in when it is.",
+   "lat": 13.07,
+   "lon": 74.99
   },
   {
    "id": "aim",
@@ -551,7 +587,9 @@
    "state": "England",
    "country": "United Kingdom",
    "city": "London",
-   "works": 1
+   "works": 1,
+   "lat": 51.51,
+   "lon": -0.13
   },
   {
    "status": "live",
@@ -584,7 +622,9 @@
    "logo": "festivals/koshala/logo.png",
    "base": "festivals/koshala/",
    "past": 1,
-   "works": 1
+   "works": 1,
+   "lat": 26.85,
+   "lon": 80.95
   },
   {
    "status": "live",
@@ -612,7 +652,9 @@
    "updated": "Nov 2026 (66 speakers on the 11th edition's speaker page; earlier editions (from 2016) are not yet captured)",
    "logo": "festivals/ailf/logo.png",
    "base": "festivals/ailf/",
-   "works": 1
+   "works": 1,
+   "lat": 23.02,
+   "lon": 72.57
   },
   {
    "status": "live",
@@ -640,7 +682,9 @@
    "updated": "Nov 2026 (12 speakers on the Edition VI page; editions I to V are not yet captured)",
    "logo": "festivals/shillong/logo.png",
    "base": "festivals/shillong/",
-   "works": 1
+   "works": 1,
+   "lat": 25.58,
+   "lon": 91.89
   },
   {
    "status": "live",
@@ -680,7 +724,9 @@
    ],
    "sched": 2026,
    "updated": "Dec 2026. 14th edition, ‘The Power of Words’, 4–6 Dec. The site lists 28 speakers for 2026 with a role line each (no bios yet), and every edition since 2013 (Spring Fest side events not included).",
-   "past": 1
+   "past": 1,
+   "lat": 30.73,
+   "lon": 76.78
   },
   {
    "status": "soon",
@@ -698,7 +744,9 @@
    "city": "Rajgir",
    "note": "The main festival is planned at Rajgir in October 2027, with a series of Nalanda Dialogues in cities before it (Thiruvananthapuram 13 Dec 2026, Bodhgaya 31 Jan 2027, Mumbai 13 Mar 2027 and more). The official site lists about 170 speakers and guests; we have not captured the list yet.",
    "logo": "festivals/nalanda/logo.png",
-   "base": "festivals/nalanda/"
+   "base": "festivals/nalanda/",
+   "lat": 25.03,
+   "lon": 85.42
   },
   {
    "status": "soon",
@@ -718,7 +766,9 @@
    "end": "2026-10-25",
    "note": "The 2026 edition has taken place. Speaker data for this festival has not been captured yet; the official site has the programme and session videos.",
    "logo": "festivals/kslf/logo.png",
-   "base": "festivals/kslf/"
+   "base": "festivals/kslf/",
+   "lat": 30.9,
+   "lon": 76.97
   },
   {
    "id": "lfl",
@@ -758,7 +808,9 @@
    "country": "India",
    "city": "Chennai",
    "past": 1,
-   "works": 1
+   "works": 1,
+   "lat": 13.08,
+   "lon": 80.27
   },
   {
    "status": "soon",
@@ -777,7 +829,9 @@
    "note": "Work in progress. The festival’s own site was not reachable when we checked, so we have no confirmed dates or speakers. Organisers: please get in touch.",
    "wip": 1,
    "logo": "assets/logo.svg",
-   "dates": "Dates to be announced"
+   "dates": "Dates to be announced",
+   "lat": 22.57,
+   "lon": 88.36
   },
   {
    "status": "soon",
@@ -795,7 +849,9 @@
    "note": "Work in progress. Organised by the Punjab Arts Council. We have not found an official website with dates or speakers. Organisers: please get in touch.",
    "wip": 1,
    "logo": "assets/logo.svg",
-   "dates": "Dates to be announced"
+   "dates": "Dates to be announced",
+   "lat": 30.73,
+   "lon": 76.78
   },
   {
    "status": "soon",
@@ -813,7 +869,9 @@
    "note": "Work in progress. We could not confirm an official website (a listed address no longer belongs to the festival), so we have no dates or speakers. Organisers: please get in touch.",
    "wip": 1,
    "logo": "assets/logo.svg",
-   "dates": "Dates to be announced"
+   "dates": "Dates to be announced",
+   "lat": 18.52,
+   "lon": 73.86
   },
   {
    "status": "soon",
@@ -831,7 +889,9 @@
    "note": "Work in progress. We have not found an official website with current dates or speakers. Organisers: please get in touch.",
    "wip": 1,
    "logo": "assets/logo.svg",
-   "dates": "Dates to be announced"
+   "dates": "Dates to be announced",
+   "lat": 28.61,
+   "lon": 77.21
   },
   {
    "id": "mbifl",
@@ -867,7 +927,9 @@
    "state": "Kerala",
    "country": "India",
    "city": "Thiruvananthapuram",
-   "works": 1
+   "works": 1,
+   "lat": 8.52,
+   "lon": 76.94
   },
   {
    "id": "wlf",
@@ -898,7 +960,9 @@
    "state": "Kerala",
    "country": "India",
    "city": "Mananthavady",
-   "works": 1
+   "works": 1,
+   "lat": 11.8,
+   "lon": 76.0
   },
   {
    "id": "glf",
@@ -917,7 +981,9 @@
    "note": "International. The 2027 speaker list has not been published yet; we will add it when it is.",
    "state": "Southern Province",
    "country": "Sri Lanka",
-   "city": "Galle"
+   "city": "Galle",
+   "lat": 6.03,
+   "lon": 80.22
   },
   {
    "id": "eibf",
@@ -934,7 +1000,9 @@
    "note": "International. The next programme has not been announced yet; we will add it when it is.",
    "state": "Scotland",
    "country": "United Kingdom",
-   "city": "Edinburgh"
+   "city": "Edinburgh",
+   "lat": 55.95,
+   "lon": -3.19
   },
   {
    "id": "hay",
@@ -953,7 +1021,9 @@
    "note": "International. The 2027 programme is not out yet. Hay Festival also runs editions in Cartagena, Nairobi, Segovia, Querétaro and elsewhere; see the official site.",
    "state": "Wales",
    "country": "United Kingdom",
-   "city": "Hay-on-Wye"
+   "city": "Hay-on-Wye",
+   "lat": 52.07,
+   "lon": -3.13
   },
   {
    "id": "hayww",
@@ -976,7 +1046,9 @@
    "updated": "Nov 2026 (programme from the festival site; speakers named where the listing gives names)",
    "state": "Wales",
    "country": "United Kingdom",
-   "city": "Hay-on-Wye"
+   "city": "Hay-on-Wye",
+   "lat": 52.07,
+   "lon": -3.13
   }
  ]
 }
