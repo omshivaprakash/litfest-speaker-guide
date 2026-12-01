@@ -1,0 +1,23 @@
+{
+ "version": "2026.12.01",
+ "built": "2026-12-01",
+ "licence": "CC BY 4.0",
+ "counts": {
+  "festivals.csv": 41,
+  "people.csv": 10058,
+  "appearances.csv": 16928,
+  "prize_wins.csv": 240,
+  "translators.csv": 433,
+  "childrens_strands.csv": 523,
+  "press_coverage.csv": 161
+ },
+ "files": {
+  "appearances.csv": "8adf178891763db6fbe2150986bfb43a29fc57eb6b3cd811937861320c3eac8f",
+  "childrens_strands.csv": "b2b7c380c7cc819c93aa8fdd5d9d5e74d347d42a0369b43cbceb853d835a9f41",
+  "festivals.csv": "1b28a676e8195d374c07143ddcba2e638f5ce6824e65401d3b820723cfb97d38",
+  "people.csv": "7c021015618c1fda5dadaca293561b2377b424315a9c9187c1af30a8305488a1",
+  "press_coverage.csv": "a74f6874cb043e87423887a776a65cbc96e483d757e092e517de90b3f7a6a1ae",
+  "prize_wins.csv": "5f990669a876182a8d5e92620d874e9eb99f3660cfb1c9e578bdaf5a9b560fff",
+  "translators.csv": "ce18b46c02c74b88f5852d53bf2ead842e87cf75f8163c7f0b1b2e8b4e26278a"
+ }
+}

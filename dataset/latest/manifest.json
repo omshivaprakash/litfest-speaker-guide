@@ -1,23 +1,23 @@
 {
- "version": "2026.11.26",
- "built": "2026-11-26",
+ "version": "2026.12.01",
+ "built": "2026-12-01",
  "licence": "CC BY 4.0",
  "counts": {
-  "festivals.csv": 34,
-  "people.csv": 9684,
-  "appearances.csv": 15961,
-  "prize_wins.csv": 235,
-  "translators.csv": 429,
+  "festivals.csv": 41,
+  "people.csv": 10058,
+  "appearances.csv": 16928,
+  "prize_wins.csv": 240,
+  "translators.csv": 433,
   "childrens_strands.csv": 523,
-  "press_coverage.csv": 125
+  "press_coverage.csv": 161
  },
  "files": {
-  "appearances.csv": "674a62fec3b9b53791a77ed989d21c31cd317c48a724d530a0cd9d27836d1f29",
+  "appearances.csv": "8adf178891763db6fbe2150986bfb43a29fc57eb6b3cd811937861320c3eac8f",
   "childrens_strands.csv": "b2b7c380c7cc819c93aa8fdd5d9d5e74d347d42a0369b43cbceb853d835a9f41",
-  "festivals.csv": "8bf018956c3742f77574fd1f5c8fbb1a50238a0af0e0aabdff6a177b920a5fad",
-  "people.csv": "b6a2878980fc8ce36c3e1276771f4e110b48f76ef768251ef367becdd77009e7",
-  "press_coverage.csv": "9628156c7eafe0b09d1c74976bfd8a1ca1e5e036091717d610a1e9491159bce2",
-  "prize_wins.csv": "44a66ac9defd6df53c037c9ef8860f19bd64be6cce833ddafc3c7d7419b7c941",
-  "translators.csv": "1d5d8cb856a53802e74bedd3915a536a9518a91364f3e8fd7bb7293435fbe9c0"
+  "festivals.csv": "1b28a676e8195d374c07143ddcba2e638f5ce6824e65401d3b820723cfb97d38",
+  "people.csv": "7c021015618c1fda5dadaca293561b2377b424315a9c9187c1af30a8305488a1",
+  "press_coverage.csv": "a74f6874cb043e87423887a776a65cbc96e483d757e092e517de90b3f7a6a1ae",
+  "prize_wins.csv": "5f990669a876182a8d5e92620d874e9eb99f3660cfb1c9e578bdaf5a9b560fff",
+  "translators.csv": "ce18b46c02c74b88f5852d53bf2ead842e87cf75f8163c7f0b1b2e8b4e26278a"
  }
 }
