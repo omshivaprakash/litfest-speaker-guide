@@ -11,7 +11,9 @@ for(const [w,h] of VPS){const p=await b.newPage({viewport:{width:w,height:h}});c
  for(const f of L.festivals){await p.goto(`${BASE}/?f=${f.id}`);await p.waitForTimeout(900);await fit(f.id);
   if(f.status!=='live')continue;
   const n=(await p.$$('.tabs button, .tabs a')).length;
-  for(let i=0;i<n;i++){const t=(await p.$$('.tabs button, .tabs a'))[i];if(!t||!(await t.isVisible()))continue;await t.click({timeout:5000});await p.waitForTimeout(350);await fit(`${f.id} tab ${i}`)}}
+  for(let i=0;i<n;i++){const t=(await p.$$('.tabs button, .tabs a'))[i];if(!t||!(await t.isVisible()))continue;await t.click({timeout:5000});await p.waitForTimeout(350);await fit(`${f.id} tab ${i}`)}
+  const sv=await p.$('[data-v=speakers]');
+  if(f.type!=='programme'&&sv&&await sv.isVisible()){await sv.click();await p.waitForTimeout(250);const sp=await p.$('.row div[data-open]');if(sp&&await sp.isVisible()){await sp.click();await p.waitForTimeout(250);const ok=await p.evaluate(()=>document.getElementById('sheet').classList.contains('open'));if(!ok)bad(`${w}x${h} ${f.id}: tapping a speaker photo does not open the profile`);await p.keyboard.press('Escape');await p.waitForTimeout(100)}}}
  await p.goto(BASE+'/?f=blf');await p.waitForTimeout(800);
  if(axeSrc&&w===390){await p.evaluate(axeSrc);const r=await p.evaluate(()=>axe.run(document,{runOnly:['wcag2a','wcag2aa']}));r.violations.forEach(v=>bad('accessibility: '+v.id+' ('+v.nodes.length+') '+v.help))}
  for(const [btn,name] of [['#gsb','search'],['#abb','about']]){await p.click(btn);await p.waitForTimeout(600);await fit(name);await p.keyboard.press('Escape');await p.waitForTimeout(150)}
