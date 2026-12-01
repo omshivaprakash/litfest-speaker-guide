@@ -165,3 +165,5 @@ Run with a Google Books API key in the `GBKEY` environment variable (never store
 
 ## CLF Literati (Chandigarh)
 `tools/build_clf.py` reads the speaker data embedded in clfliterati.com/speakers: every edition from 2013 to 2026 with a name, a role line and a photo. 2026 (4 to 6 Dec, 14th edition) has 28 speakers with photos; 318 earlier speakers are in `past.json`. The site gives a role, not a bio, so the role is the short description. Spring Fest side events are not included. `tools/check_updates.py` watches the 2026 list.
+
+CLF also: `tools/add_clf_sessions.py` attaches the 2026 programme (5 and 6 December, 21 sessions read by hand from the official schedule images, kept in `tools/history_src/clf_2026_sessions.json`) to the speakers; the schedule also names the 2026 CLF Literati Book Award winners (English Fiction: Amish for The Chola Tigers; English Non-Fiction: Shahid Siddiqui for I, Witness; Hindi: Nasera Sharma for Aaya Basant Sakhi). `tools/add_clf_press.py` adds 36 news articles from other outlets that the site lists to the press study. The sponsors list (72 partners) went to the private bundle, not this repository.
