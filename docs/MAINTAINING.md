@@ -116,3 +116,13 @@ The tests fail if any page scrolls where it should not, any script errors, any f
 
 ### Refreshing a festival without losing enrichments
 Builders rewrite a festival's folder, which would drop books, ages, picks and bio books. Use `python3 tools/merge_new_speakers.py <id> <builder command>` instead: it runs the builder, keeps the old folder, and appends only speakers that are new (with photos) plus the rebuilt history and stats. For the Bangalore Literature Festival use `tools/add_blf_new.py` (new speakers from the current speakers page) and `tools/add_blf_sessions.py` (2026 sessions from the schedule page). Then run `build_works.py`, `build_index.py`, `build_languages.py`, `build_home_stats.py`, `check_updates.py` and `validate.py`.
+
+---
+
+## Automatic daily refresh (GitHub Actions)
+Two workflows run by themselves every day; nothing needs to be installed or paid for.
+- `daily-check` (02:23 UTC) compares every festival's live speaker list with the last snapshot, writes `data/updates.json` and opens an issue when a list changed.
+- `daily-refresh` (03:47 UTC, `tools/auto_refresh.py`) acts on it: adds new speakers (with photos, books, history and, for BLF, the schedule) for BLF, CLF, Koshala, Jaipur, Hyderabad and Bhopal; sets event dates for a festival that has none, has ended or was "to be confirmed" when its official front page now shows a date range (the range must be in the future and shown at least twice; a single mention is only reported); then rebuilds the home-page totals, language view, history index and build stamp. The job validates the data and runs the browser tests. If they pass, the change goes straight to `main`; if not, it opens a pull request instead. Anything it cannot do (a site returning no names, a festival with no recipe yet, a date seen only once) is added to the open issue labelled `autorefresh`.
+- Run either by hand from the Actions tab (Run workflow), or locally: `python3 tools/auto_refresh.py --dry` shows what it would change.
+- Not automated, because the sources are images or need judgement: schedules published as pictures (CLF), bios, ages, prize facts, new-festival listings. Ask Claude to do these when the issue says so.
+- An AI agent can be added later (for example the Claude GitHub Action answering issues labelled `autorefresh`); it needs an Anthropic API key stored as a repository secret, which is the one thing only you can set up.

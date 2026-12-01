@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-01T07:45Z",
+ "checked": "2026-12-01T14:54Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
    "count": 28,
-   "previous": null,
+   "previous": 28,
    "added": [],
    "removed": [],
-   "status": "baseline recorded",
+   "status": "ok",
    "not_in_app": []
   },
   "mlf": {
@@ -48,8 +48,8 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 255,
-   "previous": 255,
+   "count": 256,
+   "previous": 256,
    "added": [],
    "removed": [],
    "status": "ok",

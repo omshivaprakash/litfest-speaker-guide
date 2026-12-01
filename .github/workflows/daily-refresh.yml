@@ -1,0 +1,90 @@
+name: daily-refresh
+# Keeps the guide current without anyone touching it:
+#  - new speakers announced by a festival are added (photos, books, history, schedule where the site publishes one)
+#  - event dates are corrected when a festival has none, has ended, or was "to be confirmed" and its site now shows a range
+#  - home-page totals, language view, history index and the build stamp are rebuilt
+# Safety: the job validates the data and runs the same browser tests as every push. If they pass, the change goes straight to main;
+# if not, it is pushed to a branch and opened as a pull request for a person. Nothing enriched by hand is overwritten.
+# Runs every day, or by hand from the Actions tab (Run workflow).
+on:
+  schedule:
+    - cron: '47 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Python packages
+        run: pip install pillow
+      - name: Refresh speakers, dates and totals
+        run: python3 tools/auto_refresh.py
+      - name: Anything to publish?
+        id: diff
+        run: |
+          # report files (data/updates*.json, auto-refresh.md) change every day; only real content counts
+          if git status --porcelain -- festivals festivals.json data/history-all.json data/home-stats.json data/languages.json data/press.json | grep -q .; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Validate data
+        if: steps.diff.outputs.changed == 'true'
+        id: validate
+        continue-on-error: true
+        run: python3 tools/validate.py
+      - name: Browser tests
+        if: steps.diff.outputs.changed == 'true'
+        id: tests
+        continue-on-error: true
+        run: |
+          npm i --no-save playwright axe-core
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          node tests/run.js
+      - name: Publish to main when everything passes
+        if: steps.diff.outputs.changed == 'true' && steps.validate.outcome == 'success' && steps.tests.outcome == 'success'
+        run: |
+          git config user.name "litfest-refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -m "Daily refresh: $(date -u +%F)" -m "$(head -c 1500 data/auto-refresh.md)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Otherwise open a pull request
+        if: steps.diff.outputs.changed == 'true' && (steps.validate.outcome != 'success' || steps.tests.outcome != 'success')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          B="auto/refresh-$(date -u +%F)"
+          git config user.name "litfest-refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$B"
+          git add -A
+          git commit -m "Daily refresh (needs review): $(date -u +%F)" -m "$(head -c 1500 data/auto-refresh.md)"
+          git push origin "$B"
+          gh pr create --base main --head "$B" --title "Daily refresh needs review $(date -u +%F)" --body "The automatic refresh changed data but validation or the browser tests failed, so it was not published. See data/auto-refresh.md and the workflow log."
+      - name: Report what needs a person
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "Needs a person" data/auto-refresh.md 2>/dev/null; then
+            gh issue list --state open --label autorefresh --json number --jq '.[0].number' > /tmp/open_issue || true
+            N=$(cat /tmp/open_issue 2>/dev/null || true)
+            gh label create autorefresh --color BFD4F2 --description "Items the daily refresh could not do by itself" 2>/dev/null || true
+            if [ -n "$N" ]; then gh issue comment "$N" --body-file data/auto-refresh.md; else gh issue create --title "Daily refresh: items that need a person" --label autorefresh --body-file data/auto-refresh.md; fi
+          fi
