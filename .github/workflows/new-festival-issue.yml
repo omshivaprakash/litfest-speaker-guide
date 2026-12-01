@@ -1,0 +1,19 @@
+name: new-festival-issue
+# Thanks people who suggest a festival and tells them what happens next. The label is created if it does not exist yet.
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  thank:
+    if: contains(github.event.issue.labels.*.name, 'new-festival')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          gh label create new-festival --repo "$GITHUB_REPOSITORY" --color 0E8A16 --description "A festival someone asked us to add" 2>/dev/null || true
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body "Thanks for the suggestion. We check the festival's official page first, then list it as upcoming (dates and any speaker list come only from the organisers' own page). If you organise it and have a speaker list, schedule or logo to share, add the link here. We will close this issue once the festival is listed, or tell you what we could not confirm."

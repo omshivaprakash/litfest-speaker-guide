@@ -1,0 +1,79 @@
+name: Suggest a festival
+description: Ask for a literature festival, sahitya sammelana or book festival to be added to LitFest Guide
+title: "New festival: "
+labels: ["new-festival"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping the guide cover more festivals. We list a festival from its **official page** (dates, speakers and schedule are only taken from there, or from the organisers). This issue is **public**, so please do not post personal phone numbers or email addresses.
+  - type: input
+    id: name
+    attributes:
+      label: Festival name
+      placeholder: e.g. Mysuru Literature Festival
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website or page
+      description: The organisers' own site, or the page they use to announce it (a Facebook or Instagram page is fine if there is no site).
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of event is it?
+      options:
+        - Literature festival
+        - Sahitya sammelana or literary convention
+        - Poetry festival
+        - Book festival or fair
+        - Children's literature festival
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: City and state or country
+      placeholder: e.g. Ballari, Karnataka
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Next dates (if announced)
+      placeholder: e.g. 28-31 Jan 2027, or "not announced"
+  - type: input
+    id: languages
+    attributes:
+      label: Main language or languages
+      placeholder: e.g. Kannada, English
+  - type: input
+    id: lineup
+    attributes:
+      label: Speaker list or schedule page (if there is one)
+      placeholder: https://
+  - type: dropdown
+    id: who
+    attributes:
+      label: Your connection
+      options:
+        - I organise it
+        - I attended or follow it
+        - I just know about it
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else we should know
+      description: Earlier editions, a past speaker archive, or where its dates are published.
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand this issue is public and I have not included personal contact details.
+          required: true
