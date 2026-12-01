@@ -19,7 +19,7 @@ jobs:
       - name: Skip when no key is set
         if: env.GBKEY == ''
         run: echo "No GOOGLE_BOOKS_KEY secret; nothing to do."
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         if: env.GBKEY != ''
         with:
           fetch-depth: 0
