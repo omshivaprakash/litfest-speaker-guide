@@ -126,3 +126,6 @@ Two workflows run by themselves every day; nothing needs to be installed or paid
 - Run either by hand from the Actions tab (Run workflow), or locally: `python3 tools/auto_refresh.py --dry` shows what it would change.
 - Not automated, because the sources are images or need judgement: schedules published as pictures (CLF), bios, ages, prize facts, new-festival listings. Ask Claude to do these when the issue says so.
 - An AI agent can be added later (for example the Claude GitHub Action answering issues labelled `autorefresh`); it needs an Anthropic API key stored as a repository secret, which is the one thing only you can set up.
+
+### Festival suggestions
+The home page's "＋ Suggest a festival" pill and the About window open GitHub's issue form `.github/ISSUE_TEMPLATE/new-festival.yml` (label `new-festival`). The `new-festival-issue` workflow thanks the person on the issue. To handle one: open the official page they give, confirm the dates there, add the festival with `tools/add_regional_festivals.py` (copy an entry; dates only from the organisers' page, otherwise mark it work in progress), run `tools/add_coords.py`, validate and push, then close the issue with a link to the festival.
