@@ -643,7 +643,7 @@
    "works": 1
   },
   {
-   "status": "soon",
+   "status": "live",
    "why": {},
    "id": "clf",
    "name": "CLF Literati (Chandigarh Literature Festival)",
@@ -658,9 +658,29 @@
    "city": "Chandigarh",
    "start": "2026-12-04",
    "end": "2026-12-06",
-   "note": "14th edition, ‘The Power of Words’. The 2026 speaker list has not been announced yet; this page will fill in when it is. Earlier editions (2013 to 2025) are listed on the official site.",
    "logo": "festivals/clf/logo.png",
-   "base": "festivals/clf/"
+   "base": "festivals/clf/",
+   "from": 2013,
+   "to": 2026,
+   "years": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "sched": 2026,
+   "updated": "Dec 2026. 14th edition, ‘The Power of Words’, 4–6 Dec. The site lists 28 speakers for 2026 with a role line each (no bios yet), and every edition since 2013 (Spring Fest side events not included).",
+   "past": 1
   },
   {
    "status": "soon",

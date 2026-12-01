@@ -162,3 +162,6 @@ Run with a Google Books API key in the `GBKEY` environment variable (never store
 
 ## Covers in All books, and who counts as an author
 `tools/fetch_work_covers.py` saves small local covers (64px JPEG, `bk/c<id>.jpg`) for the best-known 8 titles per person in works.json (1,751 covers); other titles show a coloured title tile, and a cover already held in the Books tab is reused. `tools/fix_author_flag.py` recomputes the author flag: builders set it from one primary role, so scholars, journalists, translators and filmmakers who write books were counted as non-authors. Anyone with a bio or Google Books title listed, a verified Open Library list, or a bio that says they authored a book now counts as an author (744 people changed), keeps their profession role, and gets an "Author" mark.
+
+## CLF Literati (Chandigarh)
+`tools/build_clf.py` reads the speaker data embedded in clfliterati.com/speakers: every edition from 2013 to 2026 with a name, a role line and a photo. 2026 (4 to 6 Dec, 14th edition) has 28 speakers with photos; 318 earlier speakers are in `past.json`. The site gives a role, not a bio, so the role is the short description. Spring Fest side events are not included. `tools/check_updates.py` watches the 2026 list.
