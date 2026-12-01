@@ -1,6 +1,15 @@
 {
- "checked": "2026-11-30T11:47Z",
+ "checked": "2026-12-01T07:45Z",
  "festivals": {
+  "clf": {
+   "name": "Chandigarh",
+   "count": 28,
+   "previous": null,
+   "added": [],
+   "removed": [],
+   "status": "baseline recorded",
+   "not_in_app": []
+  },
   "mlf": {
    "name": "Mysuru",
    "count": 110,
@@ -39,8 +48,8 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 253,
-   "previous": 253,
+   "count": 255,
+   "previous": 255,
    "added": [],
    "removed": [],
    "status": "ok",
@@ -58,12 +67,10 @@
   "hlf": {
    "name": "HLF",
    "count": 140,
-   "previous": 141,
+   "previous": 140,
    "added": [],
-   "removed": [
-    "Lakshmi Reddy. R"
-   ],
-   "status": "changed",
+   "removed": [],
+   "status": "ok",
    "not_in_app": []
   },
   "klf": {
@@ -77,11 +84,11 @@
   },
   "mbifl": {
    "name": "MBIFL",
-   "count": 0,
+   "count": 6,
    "previous": 6,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 6); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "wlf": {
