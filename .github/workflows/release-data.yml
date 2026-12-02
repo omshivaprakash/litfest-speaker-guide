@@ -24,8 +24,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           V=$(python3 -c "import json;print(json.load(open('dataset/latest/manifest.json'))['version'])")
-          git config user.name "litfest-release"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.name "omshivaprakash"
+          git config user.email "omshivaprakash@gmail.com"
           git add dataset
           git diff --cached --quiet || git commit -m "Dataset release $V"
           if git ls-remote --exit-code --tags origin "refs/tags/data-$V" >/dev/null 2>&1; then echo "data-$V already published"; git push origin HEAD || true; exit 0; fi

@@ -20,8 +20,8 @@ jobs:
         run: python3 tools/check_dates.py || true
       - name: Commit the report
         run: |
-          git config user.name "litfest-check"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.name "omshivaprakash"
+          git config user.email "omshivaprakash@gmail.com"
           git add data
           if git diff --cached --quiet; then echo "no change"; else git commit -m "Daily check: speaker list report" && git push; fi
       - name: Open an issue when a list changed
