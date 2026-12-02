@@ -14,8 +14,8 @@ if [ "$ok" = 1 ]; then
   sleep 2
   node tests/run.js || ok=0
 fi
-git config user.name "litfest-refresh"
-git config user.email "actions@users.noreply.github.com"
+git config user.name "omshivaprakash"
+git config user.email "omshivaprakash@gmail.com"
 if [ "$ok" = 1 ]; then
   git add -A
   git commit -m "$MSG"

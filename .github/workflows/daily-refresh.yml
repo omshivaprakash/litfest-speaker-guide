@@ -58,8 +58,8 @@ jobs:
       - name: Publish to main when everything passes
         if: steps.diff.outputs.changed == 'true' && steps.validate.outcome == 'success' && steps.tests.outcome == 'success'
         run: |
-          git config user.name "litfest-refresh"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.name "omshivaprakash"
+          git config user.email "omshivaprakash@gmail.com"
           git add -A
           git commit -m "Daily refresh: $(date -u +%F)" -m "$(head -c 1500 data/auto-refresh.md)"
           git pull --rebase origin main
@@ -70,8 +70,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           B="auto/refresh-$(date -u +%F)"
-          git config user.name "litfest-refresh"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.name "omshivaprakash"
+          git config user.email "omshivaprakash@gmail.com"
           git checkout -b "$B"
           git add -A
           git commit -m "Daily refresh (needs review): $(date -u +%F)" -m "$(head -c 1500 data/auto-refresh.md)"
