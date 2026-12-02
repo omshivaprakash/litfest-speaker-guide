@@ -71,7 +71,7 @@ for fid,page,hint,dom,text,u in rows:
             g=' '.join(toks[i:i+n]); 
             if g in names and names[g] not in sp: sp.append(names[g])
     tone='critical' if NEG.search(h) else ('positive' if POS.search(h) else 'neutral')
-    out.append({'f':fid,'y':y,'o':o[0],'l':o[1],'k':o[2],'h':h[:160],'u':u,'t':tp,'s':sp[:4],'tone':tone})
+    out.append({'f':fid,'y':y,'o':o[0],'l':o[1],'k':o[2],'h':h[:160],'u':re.sub(r'(%20|\s)+$','',u),'t':tp,'s':sp[:4],'tone':tone})
 out.sort(key=lambda x:(x['f'],-x['y'],x['o']))
 with open(B+'/press_articles.csv','w',newline='',encoding='utf-8-sig') as fh:
     w=csv.writer(fh); w.writerow(['festival','year','outlet','language','outlet_type','headline','topics','speakers_named','tone_coarse','url'])
