@@ -3,7 +3,7 @@
 const {chromium}=require('playwright');const BASE=process.env.BASE||'http://localhost:8765';const VPS=[[390,780],[360,640],[1280,720]];
 let axeSrc=null;try{axeSrc=require('fs').readFileSync(require.resolve('axe-core/axe.min.js'),'utf8')}catch(e){}
 let fails=0;const bad=(m)=>{fails++;console.log('FAIL',m)};
-(async()=>{const b=await chromium.launch();const L=await (await fetch(BASE+'/festivals.json')).json();
+(async()=>{const b=await chromium.launch(process.env.PW_EXEC?{executablePath:process.env.PW_EXEC}:{});const L=await (await fetch(BASE+'/festivals.json')).json();
 for(const [w,h] of VPS){const p=await b.newPage({viewport:{width:w,height:h}});const errs=[];
  p.on('pageerror',e=>errs.push('js: '+e.message));p.on('response',r=>{if(r.status()>=400&&!/favicon/.test(r.url()))errs.push(r.status()+' '+r.url().replace(BASE,''))});
  const fit=async(tag)=>{const o=await p.evaluate(()=>({v:document.documentElement.scrollHeight-innerHeight,h:document.documentElement.scrollWidth-innerWidth}));if(o.v>1||o.h>1)bad(`${w}x${h} ${tag} page scrolls (v${o.v} h${o.h})`)};
