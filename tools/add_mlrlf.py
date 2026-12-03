@@ -35,7 +35,7 @@ S=[
 (11,2,'3:00–4:00','ಪುಸ್ತಕ ಚರ್ಚೆ – ಬದುಕುಳಿದವರು ಕಂಡಂತೆ','Book discussion: as the survivors saw it','Book discussion',[('p','Vishweshwar Bhat'),('p','Shrikanth Shetty Karkala')]),
 (11,1,'4:00–5:00','ಚಿತ್ರ ಮತ್ತು ಚಿಂತನೆ: ಕನ್ನಡದ ಸೃಜನಶೀಲ ಜವಾಬ್ದಾರಿ','Cinema and thought: Kannada’s creative responsibility','Panel',[('p','P. Sheshadri'),('p','Malavika Avinash'),('c','Pallavi Rao Karanth')]),
 (11,2,'4:00–5:00','Book Discussion: Red Cherries on the Canara Coast: The Story of Cricket in Mangaluru and Udupi','Jayanth Kodkani in conversation with Manuja Veerappa','Book discussion',[('p','Jayanth Kodkani'),('c','Manuja Veerappa')]),
-(11,3,'4:00–5:00','ಬೊಂಬೆ ಆಟ ಪ್ರದರ್ಶನ','Puppet show by Ujjal Krishnaraj','Performance',[('s','Ujjal Krishnaraj')]),
+(11,3,'4:00–5:00','ಬೊಂಬೆ ಆಟ ಪ್ರದರ್ಶನ','Puppet show by Ujwala Krishnaraj','Performance',[('s','Ujwala Krishnaraj')]),
 (11,1,'5:00–6:00','ಸಮಾರೋಪ: ಭೈರಪ್ಪನವರ ಬೆಳಕಲ್ಲಿ ಮುಂದೆ ಬೆಳೆಯಬಹುದಾದ ಸಾಹಿತ್ಯ','Valedictory: literature that can grow in the light of Bhyrappa','Ceremony',[('p','Shatavadhani Dr. R. Ganesh'),('p','Dr. G.B. Harish')]),
 ]
 D={'sessions':[{'d':d,'f':f,'t':t,'k':k,'e':e,'th':th,'pp':[list(x) for x in pp]} for d,f,t,k,e,th,pp in S],'en':{},
