@@ -1,5 +1,54 @@
 [
  {
+  "date": "2026-12-03T00:38Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [],
+  "removed": [
+   "Mahmood Mamdani"
+  ],
+  "count": 281
+ },
+ {
+  "date": "2026-12-03T00:38Z",
+  "id": "hlf",
+  "name": "HLF",
+  "added": [
+   "Aanchal Anita Dhara",
+   "Alugandula Manohar",
+   "Arthik B",
+   "Asad R. Rahmani",
+   "Babina Chabungbam",
+   "Bahata Ansumali Mukhopadhyay",
+   "Christopher Pinney",
+   "Dhamini Ratnam",
+   "Dhrubo Jyoti",
+   "Dinesh C. Sharma",
+   "Geetha Iyer",
+   "Harish Budhwani",
+   "Heisnam Shantanu",
+   "Jerry Pinto",
+   "Justin McCarthy",
+   "K Sri Anjani",
+   "Kalpana Ramesh",
+   "Kangala Padividharaju",
+   "Krishna Ganapati",
+   "Kusuma Keshoju",
+   "Lakshmy Das",
+   "Leela Shanti Jha",
+   "Mahesh Rangarajan",
+   "Maitreyee Joshi",
+   "Manasa Kachakayala",
+   "Manasa Mogili",
+   "Manjula Reddy",
+   "Mir Ali Husain",
+   "Mohammed Sibghatullah Khan",
+   "Nandini Rajamani"
+  ],
+  "removed": [],
+  "count": 170
+ },
+ {
   "date": "2026-12-01T19:29Z",
   "id": "blf",
   "name": "BLF",
