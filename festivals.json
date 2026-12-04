@@ -107,6 +107,35 @@
    "lon": 77.59
   },
   {
+   "status": "live",
+   "why": {},
+   "id": "hortus",
+   "name": "Manorama Hortus",
+   "short": "Hortus",
+   "ab": "HOR",
+   "year": 2026,
+   "dates": "3–6 Dec 2026",
+   "venue": "Subhash Park, Kochi",
+   "url": "https://www.manoramahortus.com/",
+   "state": "Kerala",
+   "country": "India",
+   "city": "Kochi",
+   "start": "2026-12-03",
+   "end": "2026-12-06",
+   "logo": "festivals/hortus/logo.png",
+   "base": "festivals/hortus/",
+   "from": 2026,
+   "to": 2026,
+   "years": [
+    2026
+   ],
+   "sched": 2026,
+   "updated": "Dec 2026. Manorama’s art and literature festival, on now at Subhash Park, Kochi. 557 speakers with the festival’s own bios and photos, and the sessions each is listed on (titles as printed, Malayalam or English). Earlier editions are not captured yet.",
+   "lat": 9.98,
+   "lon": 76.28,
+   "works": 1
+  },
+  {
    "id": "mlrlf",
    "type": "programme",
    "status": "live",
