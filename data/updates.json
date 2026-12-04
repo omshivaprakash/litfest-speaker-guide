@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T03:18Z",
+ "checked": "2026-12-04T04:58Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -48,31 +48,12 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 273,
-   "previous": 268,
-   "added": [
-    "Anoor Vinod Shyam",
-    "Devika Cariapa",
-    "Jyoti Malhotra",
-    "Nandita Rao",
-    "Prasad Kamath",
-    "Surya Upadhyaya",
-    "Vishwajith Mattur"
-   ],
-   "removed": [
-    "Bharat ME",
-    "Soorya Upadhyaya"
-   ],
-   "status": "changed",
-   "not_in_app": [
-    "Anoor Vinod Shyam",
-    "Devika Cariapa",
-    "Jyoti Malhotra",
-    "Nandita Rao",
-    "Prasad Kamath",
-    "Surya Upadhyaya",
-    "Vishwajith Mattur"
-   ]
+   "count": 277,
+   "previous": 277,
+   "added": [],
+   "removed": [],
+   "status": "ok",
+   "not_in_app": []
   },
   "jlf": {
    "name": "JLF",
