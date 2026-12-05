@@ -1293,6 +1293,27 @@
    "why": {},
    "logo": "festivals/gmbf/logo.png",
    "base": "festivals/gmbf/"
+  },
+  {
+   "id": "alf",
+   "name": "Amaravati Literature Festival",
+   "short": "Amaravati",
+   "ab": "ALF",
+   "url": "https://www.srmap.edu.in/alf",
+   "state": "Andhra Pradesh",
+   "country": "India",
+   "city": "Amaravati",
+   "lat": 16.46,
+   "lon": 80.51,
+   "venue": "SRM University-AP, Amaravati",
+   "note": "Work in progress. An annual festival run by SRM University-AP’s Easwari School of Liberal Arts. The first edition was on 22–24 October 2025 (theme ‘Kotha Nagaram, Kotha Svaralu’, opened by Volga) and a second edition followed in October 2026, according to news reports. The next dates and the speaker lists are not captured here yet because the university’s page could not be read; please check the official page.",
+   "status": "soon",
+   "year": 2027,
+   "dates": "Dates to be announced",
+   "wip": 1,
+   "why": {},
+   "logo": "festivals/alf/logo.png",
+   "base": "festivals/alf/"
   }
  ]
 }
