@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T10:51Z",
+ "checked": "2026-12-05T12:50Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -49,19 +49,11 @@
   "blf": {
    "name": "BLF",
    "count": 278,
-   "previous": 277,
-   "added": [
-    "Neha J Hiranandani",
-    "Srilakshmi R"
-   ],
-   "removed": [
-    "Veena Naravane"
-   ],
-   "status": "changed",
-   "not_in_app": [
-    "Neha J Hiranandani",
-    "Srilakshmi R"
-   ]
+   "previous": 278,
+   "added": [],
+   "removed": [],
+   "status": "ok",
+   "not_in_app": []
   },
   "jlf": {
    "name": "JLF",
@@ -103,13 +95,9 @@
    "name": "Wayanad",
    "count": 100,
    "previous": 100,
-   "added": [
-    "Nayanathara M. G."
-   ],
-   "removed": [
-    "Nayanthara N. G."
-   ],
-   "status": "changed",
+   "added": [],
+   "removed": [],
+   "status": "ok",
    "not_in_app": [
     "Abner Manzar",
     "Anna M. M. Vetticad",
@@ -161,69 +149,11 @@
   "bplf": {
    "name": "Bhopal",
    "count": 95,
-   "previous": 67,
-   "added": [
-    "Achyut Siddu & Apoorva Mishra",
-    "Brig Sanjay Agarwal",
-    "Deepak Tiwari",
-    "Dr Meera Dass",
-    "Dr Neelkamal Kapoor",
-    "Dr Neha Jain",
-    "Dr Reetu Pandey Sharma",
-    "Dr Rima Hooja",
-    "Dr Rolii Agarwal",
-    "Dr Shriram Tiwari",
-    "Iqbal Masood",
-    "Jyoti Pande",
-    "Lory Pattanaik",
-    "Madan Mohan Upadhyay",
-    "Meenakshi Dua",
-    "Niharika Singh",
-    "Parul Sharma",
-    "Prabhat Tiwari",
-    "Raghav Chandra",
-    "Rahul Norhona",
-    "Rajesh Gaba",
-    "Seema Raizada",
-    "Shailaja Srinivasan",
-    "Shishir Priyadarshi",
-    "Shlok Chandra",
-    "Sukrita Paul Kumar",
-    "Vinita Dhondiyal Bhatnagar",
-    "Vivek Johri"
-   ],
+   "previous": 95,
+   "added": [],
    "removed": [],
-   "status": "changed",
-   "not_in_app": [
-    "Achyut Siddu & Apoorva Mishra",
-    "Brig Sanjay Agarwal",
-    "Deepak Tiwari",
-    "Dr Meera Dass",
-    "Dr Neelkamal Kapoor",
-    "Dr Neha Jain",
-    "Dr Reetu Pandey Sharma",
-    "Dr Rima Hooja",
-    "Dr Rolii Agarwal",
-    "Dr Shriram Tiwari",
-    "Iqbal Masood",
-    "Jyoti Pande",
-    "Lory Pattanaik",
-    "Madan Mohan Upadhyay",
-    "Meenakshi Dua",
-    "Niharika Singh",
-    "Parul Sharma",
-    "Prabhat Tiwari",
-    "Raghav Chandra",
-    "Rahul Norhona",
-    "Rajesh Gaba",
-    "Seema Raizada",
-    "Shailaja Srinivasan",
-    "Shishir Priyadarshi",
-    "Shlok Chandra",
-    "Sukrita Paul Kumar",
-    "Vinita Dhondiyal Bhatnagar",
-    "Vivek Johri"
-   ]
+   "status": "ok",
+   "not_in_app": []
   },
   "klm": {
    "name": "KLM",
