@@ -1,5 +1,67 @@
 [
  {
+  "date": "2026-12-05T10:51Z",
+  "id": "blf",
+  "name": "BLF",
+  "added": [
+   "Neha J Hiranandani",
+   "Srilakshmi R"
+  ],
+  "removed": [
+   "Veena Naravane"
+  ],
+  "count": 278
+ },
+ {
+  "date": "2026-12-05T10:51Z",
+  "id": "wlf",
+  "name": "Wayanad",
+  "added": [
+   "Nayanathara M. G."
+  ],
+  "removed": [
+   "Nayanthara N. G."
+  ],
+  "count": 100
+ },
+ {
+  "date": "2026-12-05T10:51Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Achyut Siddu & Apoorva Mishra",
+   "Brig Sanjay Agarwal",
+   "Deepak Tiwari",
+   "Dr Meera Dass",
+   "Dr Neelkamal Kapoor",
+   "Dr Neha Jain",
+   "Dr Reetu Pandey Sharma",
+   "Dr Rima Hooja",
+   "Dr Rolii Agarwal",
+   "Dr Shriram Tiwari",
+   "Iqbal Masood",
+   "Jyoti Pande",
+   "Lory Pattanaik",
+   "Madan Mohan Upadhyay",
+   "Meenakshi Dua",
+   "Niharika Singh",
+   "Parul Sharma",
+   "Prabhat Tiwari",
+   "Raghav Chandra",
+   "Rahul Norhona",
+   "Rajesh Gaba",
+   "Seema Raizada",
+   "Shailaja Srinivasan",
+   "Shishir Priyadarshi",
+   "Shlok Chandra",
+   "Sukrita Paul Kumar",
+   "Vinita Dhondiyal Bhatnagar",
+   "Vivek Johri"
+  ],
+  "removed": [],
+  "count": 95
+ },
+ {
   "date": "2026-12-04T04:50Z",
   "id": "blf",
   "name": "BLF",

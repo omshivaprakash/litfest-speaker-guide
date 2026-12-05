@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T04:58Z",
+ "checked": "2026-12-05T10:51Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -48,12 +48,20 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 277,
+   "count": 278,
    "previous": 277,
-   "added": [],
-   "removed": [],
-   "status": "ok",
-   "not_in_app": []
+   "added": [
+    "Neha J Hiranandani",
+    "Srilakshmi R"
+   ],
+   "removed": [
+    "Veena Naravane"
+   ],
+   "status": "changed",
+   "not_in_app": [
+    "Neha J Hiranandani",
+    "Srilakshmi R"
+   ]
   },
   "jlf": {
    "name": "JLF",
@@ -84,20 +92,24 @@
   },
   "mbifl": {
    "name": "MBIFL",
-   "count": 6,
+   "count": 0,
    "previous": 6,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 6); snapshot kept",
    "not_in_app": []
   },
   "wlf": {
    "name": "Wayanad",
    "count": 100,
    "previous": 100,
-   "added": [],
-   "removed": [],
-   "status": "ok",
+   "added": [
+    "Nayanathara M. G."
+   ],
+   "removed": [
+    "Nayanthara N. G."
+   ],
+   "status": "changed",
    "not_in_app": [
     "Abner Manzar",
     "Anna M. M. Vetticad",
@@ -117,7 +129,7 @@
     "M. K. Ramadas",
     "Murali Cheeroth",
     "N. S. Madhavan",
-    "Nayanthara N. G.",
+    "Nayanathara M. G.",
     "Nikhila Vimal",
     "Osama Manzar",
     "P. N. Gopikrishnan",
@@ -148,12 +160,70 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 67,
+   "count": 95,
    "previous": 67,
-   "added": [],
+   "added": [
+    "Achyut Siddu & Apoorva Mishra",
+    "Brig Sanjay Agarwal",
+    "Deepak Tiwari",
+    "Dr Meera Dass",
+    "Dr Neelkamal Kapoor",
+    "Dr Neha Jain",
+    "Dr Reetu Pandey Sharma",
+    "Dr Rima Hooja",
+    "Dr Rolii Agarwal",
+    "Dr Shriram Tiwari",
+    "Iqbal Masood",
+    "Jyoti Pande",
+    "Lory Pattanaik",
+    "Madan Mohan Upadhyay",
+    "Meenakshi Dua",
+    "Niharika Singh",
+    "Parul Sharma",
+    "Prabhat Tiwari",
+    "Raghav Chandra",
+    "Rahul Norhona",
+    "Rajesh Gaba",
+    "Seema Raizada",
+    "Shailaja Srinivasan",
+    "Shishir Priyadarshi",
+    "Shlok Chandra",
+    "Sukrita Paul Kumar",
+    "Vinita Dhondiyal Bhatnagar",
+    "Vivek Johri"
+   ],
    "removed": [],
-   "status": "ok",
-   "not_in_app": []
+   "status": "changed",
+   "not_in_app": [
+    "Achyut Siddu & Apoorva Mishra",
+    "Brig Sanjay Agarwal",
+    "Deepak Tiwari",
+    "Dr Meera Dass",
+    "Dr Neelkamal Kapoor",
+    "Dr Neha Jain",
+    "Dr Reetu Pandey Sharma",
+    "Dr Rima Hooja",
+    "Dr Rolii Agarwal",
+    "Dr Shriram Tiwari",
+    "Iqbal Masood",
+    "Jyoti Pande",
+    "Lory Pattanaik",
+    "Madan Mohan Upadhyay",
+    "Meenakshi Dua",
+    "Niharika Singh",
+    "Parul Sharma",
+    "Prabhat Tiwari",
+    "Raghav Chandra",
+    "Rahul Norhona",
+    "Rajesh Gaba",
+    "Seema Raizada",
+    "Shailaja Srinivasan",
+    "Shishir Priyadarshi",
+    "Shlok Chandra",
+    "Sukrita Paul Kumar",
+    "Vinita Dhondiyal Bhatnagar",
+    "Vivek Johri"
+   ]
   },
   "klm": {
    "name": "KLM",
