@@ -1,5 +1,36 @@
 [
  {
+  "date": "2026-12-07T11:42Z",
+  "id": "blf",
+  "name": "BLF",
+  "added": [
+   "A Narayana",
+   "Anke Gowda M",
+   "Anupama K Benachinamardi",
+   "Chand Pasha NS",
+   "Dr. Sanjay Gubbi",
+   "Girija P Siddi",
+   "HM Ramachandra",
+   "Kusuma Ayarahalli",
+   "MR Kamala",
+   "Nithyananda B Shetty",
+   "NS Gundur",
+   "Padmanabha Bhat Shevkar",
+   "Prithvi Datta Chandra Shobhi",
+   "Purushothama Bilimale",
+   "Rajendra Chenni",
+   "S Diwakar",
+   "Satish Tiptur",
+   "Selvi Gowda",
+   "Shruthi Reddy",
+   "SN Sridhar",
+   "Sumangala",
+   "V L Narasimhamurthy"
+  ],
+  "removed": [],
+  "count": 300
+ },
+ {
   "date": "2026-12-05T10:51Z",
   "id": "blf",
   "name": "BLF",
