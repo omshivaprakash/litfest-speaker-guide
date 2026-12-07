@@ -1,8 +1,7 @@
-Automatic refresh 2026-12-05 12:51Z
+Automatic refresh 2026-12-07 14:25Z
 
 Changed:
-- blf: new speakers added (Neha J Hiranandani, Srilakshmi R)
-- bplf: new speakers added (Achyut Siddu & Apoorva Mishra, Brig Sanjay Agarwal, Deepak Tiwari, Dr Meera Dass, Dr Neelkamal Kapoor, Dr Neha Jain…)
+- blf: new speakers added (A Narayana, Anke Gowda M, Anupama K Benachinamardi, Chand Pasha NS, Dr. Sanjay Gubbi, G N Mohan…)
 
 Needs a person:
 - KLF: fetch problem: source returned 0 names (was 495); snapshot kept
