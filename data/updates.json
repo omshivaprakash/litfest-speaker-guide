@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T14:24Z",
+ "checked": "2026-12-08T13:23Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -50,10 +50,22 @@
    "name": "BLF",
    "count": 301,
    "previous": 301,
-   "added": [],
-   "removed": [],
-   "status": "ok",
-   "not_in_app": []
+   "added": [
+    "Jeevanath Viswanath",
+    "JG Nagaraj",
+    "Tanveer Ahmed A"
+   ],
+   "removed": [
+    "Purushothama Bilimale",
+    "Satwik Gade",
+    "Vasuki K"
+   ],
+   "status": "changed",
+   "not_in_app": [
+    "Jeevanath Viswanath",
+    "JG Nagaraj",
+    "Tanveer Ahmed A"
+   ]
   },
   "jlf": {
    "name": "JLF",
@@ -148,12 +160,72 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 95,
+   "count": 119,
    "previous": 95,
-   "added": [],
-   "removed": [],
-   "status": "ok",
-   "not_in_app": []
+   "added": [
+    "Ambreen Khan",
+    "Asad Rahmani",
+    "Ashok Jamnani",
+    "Ashutosh Dubey",
+    "Bhaskar Indrakanti",
+    "Claudia Ciesla",
+    "Deepak Singh Tomar",
+    "Huzoor Choudhry",
+    "Jyoti Ratre",
+    "Kaneez Razavi",
+    "Kartikeya Vajpai",
+    "Kiran Bedi",
+    "Manoj Shrivastava",
+    "Mukul Kulshrestha",
+    "Neha Shrivastava",
+    "P K Dash",
+    "Prashasti Dubey",
+    "Priyani Vani Panditt",
+    "Purabi Shridhar",
+    "Rachita Ramya",
+    "Rashmi Bhargava",
+    "Renu Tiwari",
+    "Santosh Choubey",
+    "Seema Verma",
+    "SP Yadav",
+    "Vincent Robin-Gazsity",
+    "Vinita Dhondhiyal Bhatnagar"
+   ],
+   "removed": [
+    "Dr Shriram Tiwari",
+    "Shailaja Srinivasan",
+    "Vinita Dhondiyal Bhatnagar"
+   ],
+   "status": "changed",
+   "not_in_app": [
+    "Ambreen Khan",
+    "Asad Rahmani",
+    "Ashok Jamnani",
+    "Ashutosh Dubey",
+    "Bhaskar Indrakanti",
+    "Claudia Ciesla",
+    "Deepak Singh Tomar",
+    "Huzoor Choudhry",
+    "Jyoti Ratre",
+    "Kaneez Razavi",
+    "Kartikeya Vajpai",
+    "Kiran Bedi",
+    "Manoj Shrivastava",
+    "Mukul Kulshrestha",
+    "Neha Shrivastava",
+    "P K Dash",
+    "Prashasti Dubey",
+    "Priyani Vani Panditt",
+    "Purabi Shridhar",
+    "Rachita Ramya",
+    "Rashmi Bhargava",
+    "Renu Tiwari",
+    "Santosh Choubey",
+    "Seema Verma",
+    "SP Yadav",
+    "Vincent Robin-Gazsity",
+    "Vinita Dhondhiyal Bhatnagar"
+   ]
   },
   "klm": {
    "name": "KLM",

@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-08T13:23Z",
+  "id": "blf",
+  "name": "BLF",
+  "added": [
+   "Jeevanath Viswanath",
+   "JG Nagaraj",
+   "Tanveer Ahmed A"
+  ],
+  "removed": [
+   "Purushothama Bilimale",
+   "Satwik Gade",
+   "Vasuki K"
+  ],
+  "count": 301
+ },
+ {
+  "date": "2026-12-08T13:23Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Ambreen Khan",
+   "Asad Rahmani",
+   "Ashok Jamnani",
+   "Ashutosh Dubey",
+   "Bhaskar Indrakanti",
+   "Claudia Ciesla",
+   "Deepak Singh Tomar",
+   "Huzoor Choudhry",
+   "Jyoti Ratre",
+   "Kaneez Razavi",
+   "Kartikeya Vajpai",
+   "Kiran Bedi",
+   "Manoj Shrivastava",
+   "Mukul Kulshrestha",
+   "Neha Shrivastava",
+   "P K Dash",
+   "Prashasti Dubey",
+   "Priyani Vani Panditt",
+   "Purabi Shridhar",
+   "Rachita Ramya",
+   "Rashmi Bhargava",
+   "Renu Tiwari",
+   "Santosh Choubey",
+   "Seema Verma",
+   "SP Yadav",
+   "Vincent Robin-Gazsity",
+   "Vinita Dhondhiyal Bhatnagar"
+  ],
+  "removed": [
+   "Dr Shriram Tiwari",
+   "Shailaja Srinivasan",
+   "Vinita Dhondiyal Bhatnagar"
+  ],
+  "count": 119
+ },
+ {
   "date": "2026-12-07T14:16Z",
   "id": "blf",
   "name": "BLF",
