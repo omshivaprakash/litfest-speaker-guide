@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-08T14:57Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Danish Iqbal",
+   "Manu Shrivastava",
+   "Neelam Saxena Chandra",
+   "Rene Singh"
+  ],
+  "removed": [],
+  "count": 123
+ },
+ {
   "date": "2026-12-08T13:23Z",
   "id": "blf",
   "name": "BLF",

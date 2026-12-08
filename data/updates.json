@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T13:23Z",
+ "checked": "2026-12-08T15:25Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -50,22 +50,10 @@
    "name": "BLF",
    "count": 301,
    "previous": 301,
-   "added": [
-    "Jeevanath Viswanath",
-    "JG Nagaraj",
-    "Tanveer Ahmed A"
-   ],
-   "removed": [
-    "Purushothama Bilimale",
-    "Satwik Gade",
-    "Vasuki K"
-   ],
-   "status": "changed",
-   "not_in_app": [
-    "Jeevanath Viswanath",
-    "JG Nagaraj",
-    "Tanveer Ahmed A"
-   ]
+   "added": [],
+   "removed": [],
+   "status": "ok",
+   "not_in_app": []
   },
   "jlf": {
    "name": "JLF",
@@ -160,43 +148,11 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 119,
-   "previous": 95,
-   "added": [
-    "Ambreen Khan",
-    "Asad Rahmani",
-    "Ashok Jamnani",
-    "Ashutosh Dubey",
-    "Bhaskar Indrakanti",
-    "Claudia Ciesla",
-    "Deepak Singh Tomar",
-    "Huzoor Choudhry",
-    "Jyoti Ratre",
-    "Kaneez Razavi",
-    "Kartikeya Vajpai",
-    "Kiran Bedi",
-    "Manoj Shrivastava",
-    "Mukul Kulshrestha",
-    "Neha Shrivastava",
-    "P K Dash",
-    "Prashasti Dubey",
-    "Priyani Vani Panditt",
-    "Purabi Shridhar",
-    "Rachita Ramya",
-    "Rashmi Bhargava",
-    "Renu Tiwari",
-    "Santosh Choubey",
-    "Seema Verma",
-    "SP Yadav",
-    "Vincent Robin-Gazsity",
-    "Vinita Dhondhiyal Bhatnagar"
-   ],
-   "removed": [
-    "Dr Shriram Tiwari",
-    "Shailaja Srinivasan",
-    "Vinita Dhondiyal Bhatnagar"
-   ],
-   "status": "changed",
+   "count": 123,
+   "previous": 123,
+   "added": [],
+   "removed": [],
+   "status": "ok",
    "not_in_app": [
     "Ambreen Khan",
     "Asad Rahmani",
@@ -204,6 +160,7 @@
     "Ashutosh Dubey",
     "Bhaskar Indrakanti",
     "Claudia Ciesla",
+    "Danish Iqbal",
     "Deepak Singh Tomar",
     "Huzoor Choudhry",
     "Jyoti Ratre",
@@ -211,7 +168,9 @@
     "Kartikeya Vajpai",
     "Kiran Bedi",
     "Manoj Shrivastava",
+    "Manu Shrivastava",
     "Mukul Kulshrestha",
+    "Neelam Saxena Chandra",
     "Neha Shrivastava",
     "P K Dash",
     "Prashasti Dubey",
@@ -219,6 +178,7 @@
     "Purabi Shridhar",
     "Rachita Ramya",
     "Rashmi Bhargava",
+    "Rene Singh",
     "Renu Tiwari",
     "Santosh Choubey",
     "Seema Verma",
