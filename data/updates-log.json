@@ -1,5 +1,48 @@
 [
  {
+  "date": "2026-12-09T15:00Z",
+  "id": "blf",
+  "name": "BLF",
+  "added": [
+   "Hulugappa Kattimani",
+   "Prema Govindan"
+  ],
+  "removed": [],
+  "count": 303
+ },
+ {
+  "date": "2026-12-09T15:00Z",
+  "id": "wlf",
+  "name": "Wayanad",
+  "added": [
+   "Jobin Joy",
+   "K. Satchidanandan"
+  ],
+  "removed": [
+   "Dr. Jayaraj Sundaresan",
+   "Jobin Joy (Binjo Vango)"
+  ],
+  "count": 100
+ },
+ {
+  "date": "2026-12-09T15:00Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Danish Iqbal",
+   "Gopa Pandey",
+   "Madan Sabnavis",
+   "Manu Shrivastava",
+   "Neelam Saxena Chandra",
+   "Prabhat Poddar",
+   "Rajeev Mishra",
+   "Rene Singh",
+   "Sanghita Singh"
+  ],
+  "removed": [],
+  "count": 128
+ },
+ {
   "date": "2026-12-08T13:23Z",
   "id": "blf",
   "name": "BLF",
