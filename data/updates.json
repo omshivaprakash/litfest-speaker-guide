@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T15:00Z",
+ "checked": "2026-12-09T17:34Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -49,20 +49,11 @@
   "blf": {
    "name": "BLF",
    "count": 303,
-   "previous": 301,
-   "added": [
-    "Hulugappa Kattimani",
-    "Prema Govindan"
-   ],
+   "previous": 303,
+   "added": [],
    "removed": [],
-   "status": "changed",
-   "not_in_app": [
-    "Hulugappa Kattimani",
-    "Jeevanath Viswanath",
-    "JG Nagaraj",
-    "Prema Govindan",
-    "Tanveer Ahmed A"
-   ]
+   "status": "ok",
+   "not_in_app": []
   },
   "jlf": {
    "name": "JLF",
@@ -104,15 +95,9 @@
    "name": "Wayanad",
    "count": 100,
    "previous": 100,
-   "added": [
-    "Jobin Joy",
-    "K. Satchidanandan"
-   ],
-   "removed": [
-    "Dr. Jayaraj Sundaresan",
-    "Jobin Joy (Binjo Vango)"
-   ],
-   "status": "changed",
+   "added": [],
+   "removed": [],
+   "status": "ok",
    "not_in_app": [
     "Abner Manzar",
     "Anna M. M. Vetticad",
@@ -164,20 +149,10 @@
   "bplf": {
    "name": "Bhopal",
    "count": 128,
-   "previous": 119,
-   "added": [
-    "Danish Iqbal",
-    "Gopa Pandey",
-    "Madan Sabnavis",
-    "Manu Shrivastava",
-    "Neelam Saxena Chandra",
-    "Prabhat Poddar",
-    "Rajeev Mishra",
-    "Rene Singh",
-    "Sanghita Singh"
-   ],
+   "previous": 128,
+   "added": [],
    "removed": [],
-   "status": "changed",
+   "status": "ok",
    "not_in_app": [
     "Ambreen Khan",
     "Asad Rahmani",
