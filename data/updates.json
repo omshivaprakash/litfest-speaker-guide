@@ -1,13 +1,15 @@
 {
- "checked": "2026-12-09T15:00Z",
+ "checked": "2026-12-10T16:57Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
-   "count": 28,
+   "count": 27,
    "previous": 28,
    "added": [],
-   "removed": [],
-   "status": "ok",
+   "removed": [
+    "Babu Singh Maan"
+   ],
+   "status": "changed",
    "not_in_app": []
   },
   "mlf": {
@@ -49,13 +51,10 @@
   "blf": {
    "name": "BLF",
    "count": 303,
-   "previous": 301,
-   "added": [
-    "Hulugappa Kattimani",
-    "Prema Govindan"
-   ],
+   "previous": 303,
+   "added": [],
    "removed": [],
-   "status": "changed",
+   "status": "ok",
    "not_in_app": [
     "Hulugappa Kattimani",
     "Jeevanath Viswanath",
@@ -104,15 +103,9 @@
    "name": "Wayanad",
    "count": 100,
    "previous": 100,
-   "added": [
-    "Jobin Joy",
-    "K. Satchidanandan"
-   ],
-   "removed": [
-    "Dr. Jayaraj Sundaresan",
-    "Jobin Joy (Binjo Vango)"
-   ],
-   "status": "changed",
+   "added": [],
+   "removed": [],
+   "status": "ok",
    "not_in_app": [
     "Abner Manzar",
     "Anna M. M. Vetticad",
@@ -163,20 +156,25 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 128,
-   "previous": 119,
+   "count": 137,
+   "previous": 128,
    "added": [
-    "Danish Iqbal",
-    "Gopa Pandey",
-    "Madan Sabnavis",
-    "Manu Shrivastava",
-    "Neelam Saxena Chandra",
-    "Prabhat Poddar",
-    "Rajeev Mishra",
-    "Rene Singh",
-    "Sanghita Singh"
+    "Budr Wasti",
+    "Cheyenne Olivier",
+    "Dr Saket Badola",
+    "Dr Saloni Sidana",
+    "Gen Manvendra Singh",
+    "Getty Hesse",
+    "Rajesh Gopal",
+    "Rashmi Narzary",
+    "Rolii Agrawal",
+    "Shivakant Bajpai",
+    "Tejaswi Naik"
    ],
-   "removed": [],
+   "removed": [
+    "Rolii Agarwal",
+    "Seema Raizada"
+   ],
    "status": "changed",
    "not_in_app": [
     "Ambreen Khan",
@@ -184,9 +182,15 @@
     "Ashok Jamnani",
     "Ashutosh Dubey",
     "Bhaskar Indrakanti",
+    "Budr Wasti",
+    "Cheyenne Olivier",
     "Claudia Ciesla",
     "Danish Iqbal",
     "Deepak Singh Tomar",
+    "Dr Saket Badola",
+    "Dr Saloni Sidana",
+    "Gen Manvendra Singh",
+    "Getty Hesse",
     "Gopa Pandey",
     "Huzoor Choudhry",
     "Jyoti Ratre",
@@ -206,13 +210,18 @@
     "Purabi Shridhar",
     "Rachita Ramya",
     "Rajeev Mishra",
+    "Rajesh Gopal",
     "Rashmi Bhargava",
+    "Rashmi Narzary",
     "Rene Singh",
     "Renu Tiwari",
+    "Rolii Agrawal",
     "Sanghita Singh",
     "Santosh Choubey",
     "Seema Verma",
+    "Shivakant Bajpai",
     "SP Yadav",
+    "Tejaswi Naik",
     "Vincent Robin-Gazsity",
     "Vinita Dhondhiyal Bhatnagar"
    ]

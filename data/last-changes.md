@@ -1,10 +1,9 @@
-Speaker lists changed on the festivals' sites (checked 2026-12-09T15:00Z):
+Speaker lists changed on the festivals' sites (checked 2026-12-10T16:57Z):
 
-- **BLF**: 2 added (Hulugappa Kattimani, Prema Govindan)
-- **Wayanad**: 2 added (Jobin Joy, K. Satchidanandan), 2 removed (Dr. Jayaraj Sundaresan, Jobin Joy (Binjo Vango))
-- **Bhopal**: 9 added (Danish Iqbal, Gopa Pandey, Madan Sabnavis, Manu Shrivastava, Neelam Saxena Chandra, Prabhat Poddar, Rajeev Mishra, Rene Singh, Sanghita Singh)
+- **Chandigarh**: 0 added, 1 removed (Babu Singh Maan)
+- **Bhopal**: 11 added (Budr Wasti, Cheyenne Olivier, Dr Saket Badola, Dr Saloni Sidana, Gen Manvendra Singh, Getty Hesse, Rajesh Gopal, Rashmi Narzary, Rolii Agrawal, Shivakant Bajpai, Tejaswi Naik), 2 removed (Rolii Agarwal, Seema Raizada)
 
 Names live on the sites but not yet in the app:
 - BLF: 5
 - Wayanad: 36
-- Bhopal: 36
+- Bhopal: 47

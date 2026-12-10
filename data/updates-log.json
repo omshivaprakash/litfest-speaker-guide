@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-10T16:57Z",
+  "id": "clf",
+  "name": "Chandigarh",
+  "added": [],
+  "removed": [
+   "Babu Singh Maan"
+  ],
+  "count": 27
+ },
+ {
+  "date": "2026-12-10T16:57Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Budr Wasti",
+   "Cheyenne Olivier",
+   "Dr Saket Badola",
+   "Dr Saloni Sidana",
+   "Gen Manvendra Singh",
+   "Getty Hesse",
+   "Rajesh Gopal",
+   "Rashmi Narzary",
+   "Rolii Agrawal",
+   "Shivakant Bajpai",
+   "Tejaswi Naik"
+  ],
+  "removed": [
+   "Rolii Agarwal",
+   "Seema Raizada"
+  ],
+  "count": 137
+ },
+ {
   "date": "2026-12-09T15:00Z",
   "id": "blf",
   "name": "BLF",
