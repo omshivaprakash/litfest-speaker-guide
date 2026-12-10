@@ -1,15 +1,13 @@
 {
- "checked": "2026-12-10T16:57Z",
+ "checked": "2026-12-10T19:08Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
    "count": 27,
-   "previous": 28,
+   "previous": 27,
    "added": [],
-   "removed": [
-    "Babu Singh Maan"
-   ],
-   "status": "changed",
+   "removed": [],
+   "status": "ok",
    "not_in_app": []
   },
   "mlf": {
@@ -55,13 +53,7 @@
    "added": [],
    "removed": [],
    "status": "ok",
-   "not_in_app": [
-    "Hulugappa Kattimani",
-    "Jeevanath Viswanath",
-    "JG Nagaraj",
-    "Prema Govindan",
-    "Tanveer Ahmed A"
-   ]
+   "not_in_app": []
   },
   "jlf": {
    "name": "JLF",
@@ -157,25 +149,10 @@
   "bplf": {
    "name": "Bhopal",
    "count": 137,
-   "previous": 128,
-   "added": [
-    "Budr Wasti",
-    "Cheyenne Olivier",
-    "Dr Saket Badola",
-    "Dr Saloni Sidana",
-    "Gen Manvendra Singh",
-    "Getty Hesse",
-    "Rajesh Gopal",
-    "Rashmi Narzary",
-    "Rolii Agrawal",
-    "Shivakant Bajpai",
-    "Tejaswi Naik"
-   ],
-   "removed": [
-    "Rolii Agarwal",
-    "Seema Raizada"
-   ],
-   "status": "changed",
+   "previous": 137,
+   "added": [],
+   "removed": [],
+   "status": "ok",
    "not_in_app": [
     "Ambreen Khan",
     "Asad Rahmani",

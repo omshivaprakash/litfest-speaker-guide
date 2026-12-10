@@ -1,7 +1,8 @@
-Automatic refresh 2026-12-07 14:25Z
+Automatic refresh 2026-12-10 19:08Z
 
 Changed:
-- blf: new speakers added (A Narayana, Anke Gowda M, Anupama K Benachinamardi, Chand Pasha NS, Dr. Sanjay Gubbi, G N Mohan…)
+- blf: new speakers added (Hulugappa Kattimani, Jeevanath Viswanath, JG Nagaraj, Prema Govindan, Tanveer Ahmed A)
+- bplf: new speakers added (Ambreen Khan, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey, Bhaskar Indrakanti, Budr Wasti…)
 
 Needs a person:
 - KLF: fetch problem: source returned 0 names (was 495); snapshot kept
