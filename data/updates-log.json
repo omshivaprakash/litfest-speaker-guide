@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-12T18:58Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Ashwajeet Garg",
+   "Diwakar Shukla",
+   "O P Rawat",
+   "Subimal Bhattacharjee"
+  ],
+  "removed": [],
+  "count": 141
+ },
+ {
   "date": "2026-12-12T16:59Z",
   "id": "mbifl",
   "name": "MBIFL",
