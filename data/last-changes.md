@@ -1,9 +1,10 @@
-Speaker lists changed on the festivals' sites (checked 2026-12-12T16:59Z):
+Speaker lists changed on the festivals' sites (checked 2026-12-13T16:08Z):
 
-- **MBIFL**: 67 added (Alankode Leelakrishnan, Amitabh Mattoo, Anant Sonawane, Anas Rahman Junaid, Apoorvanand Jha, Athulya K.V, Avinash Kaul, Benyamin, Bijal Vachharajani, C.K. Vineeth, Chandramathi, Chandy Oommen…)
+- **JLF**: 1 added (Himani Mehta Dehlvi)
+- **Bhopal**: 7 added (Ashwajeet Garg, Binod Kumar Mishra, Diwakar Shukla, Nusrat Mehdi, O P Rawat, Shalini Mahajan, Subimal Bhattacharjee)
 
 Names live on the sites but not yet in the app:
 - BLF: 8
-- JLF: 76
-- MBIFL: 67
+- JLF: 77
 - Wayanad: 37
+- Bhopal: 54
