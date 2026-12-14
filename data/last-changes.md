@@ -1,10 +1,12 @@
-Speaker lists changed on the festivals' sites (checked 2026-12-13T16:08Z):
+Speaker lists changed on the festivals' sites (checked 2026-12-14T17:37Z):
 
-- **JLF**: 1 added (Himani Mehta Dehlvi)
-- **Bhopal**: 7 added (Ashwajeet Garg, Binod Kumar Mishra, Diwakar Shukla, Nusrat Mehdi, O P Rawat, Shalini Mahajan, Subimal Bhattacharjee)
+- **JLF**: 2 added (Anjum Hasan, Shamma Al Mulla)
+- **HLF**: 44 added (Aditya Arya, Akriti Tyagi, Anuja Chandramouli, Devdutt Pattanaik, Frank Smith, Guru Rewben Mashangva, Jhilam Chattaraj, Kinnera Sastry, Lora Tomaš, Malavika Kundu, Marius Ivaškevičius, Mihira Sood…)
+- **Wayanad**: 1 added (Ananthamurthy International School), 1 removed (Kalpatta Narayanan)
 
 Names live on the sites but not yet in the app:
 - BLF: 8
-- JLF: 77
-- Wayanad: 37
+- JLF: 79
+- HLF: 44
+- Wayanad: 38
 - Bhopal: 54

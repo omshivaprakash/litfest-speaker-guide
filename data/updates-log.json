@@ -1,5 +1,81 @@
 [
  {
+  "date": "2026-12-14T17:37Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Anjum Hasan",
+   "Shamma Al Mulla"
+  ],
+  "removed": [],
+  "count": 355
+ },
+ {
+  "date": "2026-12-14T17:37Z",
+  "id": "hlf",
+  "name": "HLF",
+  "added": [
+   "Aditya Arya",
+   "Akriti Tyagi",
+   "Anuja Chandramouli",
+   "Devdutt Pattanaik",
+   "Frank Smith",
+   "Guru Rewben Mashangva",
+   "Jhilam Chattaraj",
+   "Kinnera Sastry",
+   "Lora Tomaš",
+   "Malavika Kundu",
+   "Marius Ivaškevičius",
+   "Mihira Sood",
+   "Nilanjan P. Choudhury",
+   "Niranjan Bhaskar",
+   "Oinam Doren",
+   "P Juchitra",
+   "Pankaj Rishi Kumar",
+   "Phaneendra Adapala",
+   "Prakash Braggs",
+   "Prerna Gupta",
+   "Raghavendra Gadagkar",
+   "Rajesh Vetcha",
+   "Ramesh Karthik Nayak",
+   "Ratheesh K. R.",
+   "Ringwon T Ngahor",
+   "Sadaf Wani",
+   "Sameer Shisodia",
+   "Sanchita Khurana",
+   "Sarah Hachem",
+   "Shashi Tharoor",
+   "Siddharth Kulkarni",
+   "Sita Reddy",
+   "Sitabhra Sinha",
+   "Sridevi Jasti",
+   "Sucheta Dasgupta",
+   "Sudhir Chandra",
+   "Surjit Nongmeikapam",
+   "Uma Damodar Sridhar",
+   "Vennela Bhimavarapu",
+   "Vibha Batra",
+   "Vibhash",
+   "Vinod Asudani",
+   "William Elison",
+   "Yuvan Aves"
+  ],
+  "removed": [],
+  "count": 214
+ },
+ {
+  "date": "2026-12-14T17:37Z",
+  "id": "wlf",
+  "name": "Wayanad",
+  "added": [
+   "Ananthamurthy International School"
+  ],
+  "removed": [
+   "Kalpatta Narayanan"
+  ],
+  "count": 100
+ },
+ {
   "date": "2026-12-13T16:08Z",
   "id": "jlf",
   "name": "JLF",
