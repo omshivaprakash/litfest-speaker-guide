@@ -1,0 +1,103 @@
+name: event-watch
+# Extra attention for festivals that are about to happen. Twice a day it asks tools/event_watch.py which festivals are
+#   - a week ahead (7 or 6 days before the first day),
+#   - just before (2, 1 or 0 days before), or
+#   - on right now,
+# and refreshes exactly those from their own sites (new speakers, photos, and the BLF schedule), even when the daily speaker
+# comparison saw nothing new. Festivals with no automatic recipe yet are listed in a standing issue (label eventwatch) so a person
+# checks their portal. Same safety as daily-refresh: validate + browser tests first; a failure opens a pull request instead of publishing.
+# Runs twice a day, or by hand from the Actions tab (Run workflow).
+on:
+  schedule:
+    - cron: '41 1 * * *'
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Python packages
+        run: pip install pillow
+      - name: Which festivals are close?
+        id: win
+        run: |
+          IDS=$(python3 tools/event_watch.py)
+          echo "ids=$IDS" >> "$GITHUB_OUTPUT"
+          echo "Close festivals with a recipe: ${IDS:-none}"
+      - name: Refresh them from their sites
+        if: steps.win.outputs.ids != ''
+        run: python3 tools/auto_refresh.py --force "${{ steps.win.outputs.ids }}"
+      - name: Anything to publish?
+        id: diff
+        run: |
+          if git status --porcelain -- festivals festivals.json data/history-all.json data/home-stats.json data/languages.json data/press.json | grep -q .; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Validate data
+        if: steps.diff.outputs.changed == 'true'
+        id: validate
+        continue-on-error: true
+        run: python3 tools/validate.py
+      - name: Browser tests
+        if: steps.diff.outputs.changed == 'true'
+        id: tests
+        continue-on-error: true
+        run: |
+          npm i --no-save playwright axe-core
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 >/dev/null 2>&1 &
+          sleep 2
+          node tests/run.js
+      - name: Publish to main when everything passes
+        if: steps.diff.outputs.changed == 'true' && steps.validate.outcome == 'success' && steps.tests.outcome == 'success'
+        run: |
+          git config user.name "omshivaprakash"
+          git config user.email "omshivaprakash@gmail.com"
+          git add -A
+          git commit -m "Event watch: $(date -u +%F)" -m "$(head -c 1500 data/event-watch.md)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Otherwise open a pull request
+        if: steps.diff.outputs.changed == 'true' && (steps.validate.outcome != 'success' || steps.tests.outcome != 'success')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          B="auto/event-watch-$(date -u +%F-%H)"
+          git config user.name "omshivaprakash"
+          git config user.email "omshivaprakash@gmail.com"
+          git checkout -b "$B"
+          git add -A
+          git commit -m "Event watch (needs review): $(date -u +%F)" -m "$(head -c 1500 data/event-watch.md)"
+          git push origin "$B"
+          gh pr create --base main --head "$B" --title "Event watch needs review $(date -u +%F)" --body "A refresh for a festival that is about to start changed data, but validation or the browser tests failed, so it was not published. See data/event-watch.md and the workflow log."
+      - name: Tell a person about festivals with no automatic refresh
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "NO automatic recipe" data/event-watch.md 2>/dev/null; then
+            gh label create eventwatch --color FBCA04 --description "Festivals about to start whose portal needs a manual look" 2>/dev/null || true
+            N=$(gh issue list --state open --label eventwatch --json number --jq '.[0].number' || true)
+            if [ -n "$N" ]; then
+              # comment only when the list changed since the last comment, to avoid daily noise
+              LAST=$(gh issue view "$N" --json comments --jq '.comments[-1].body // ""')
+              if [ "$LAST" != "$(cat data/event-watch.md)" ]; then gh issue comment "$N" --body-file data/event-watch.md; fi
+            else
+              gh issue create --title "Event watch: festivals about to start that need a manual check" --label eventwatch --body-file data/event-watch.md
+            fi
+          fi

@@ -33,6 +33,6 @@ for y,ns in fh.items():
         if norm(n) not in seen: cur.append(n); seen.add(norm(n))
     oh[y]=sorted(cur,key=str.lower)
 if oh: json.dump(oh,open(hp,'w',encoding='utf8'),ensure_ascii=False)
-if fs is not None: json.dump(fs,open(D+'/stats.json','w',encoding='utf8'))
+if fs is not None and (fs.get('per') or not os.path.exists(D+'/stats.json')): json.dump(fs,open(D+'/stats.json','w',encoding='utf8'))   # a failed fetch gives empty stats: keep the old ones then
 shutil.rmtree(bak)
 print(fid,'added',len(new),'new speakers:',[o['n'] for o in new])

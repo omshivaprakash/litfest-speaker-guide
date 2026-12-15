@@ -6,9 +6,11 @@ What it does, in order, and only ever ADDS or corrects - nothing the maintainers
     or its dates were still "to be confirmed". Conservative: the range must be in the future, within 14 months, and appear on the page at least twice.
  4. If anything changed: refresh books for the new people, author flags, combined history, language view, home-page totals, check_updates baseline, build stamp.
  5. Write data/auto-refresh.md (what changed, what needs a person).
-Usage: python3 tools/auto_refresh.py [--dry]    (--dry prints what it would do and changes nothing)"""
+Usage: python3 tools/auto_refresh.py [--dry] [--force id,id]    (--dry prints what it would do and changes nothing; --force runs those festivals' recipes even when
+the speaker diff shows nothing new, used by event_watch.py in the week before and during an event so schedules and late additions are picked up)"""
 import json,os,re,sys,subprocess,datetime,urllib.request,html,tempfile,shutil
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); T=os.path.join(R,'tools')
+FORCE=[x for x in (sys.argv[sys.argv.index('--force')+1] if '--force' in sys.argv else '').split(',') if x]
 DRY='--dry' in sys.argv; TODAY=datetime.date.today(); LOG=[]; TODO=[]; CHANGED=set()
 UA={'User-Agent':'Mozilla/5.0 (LitFest Guide daily refresh)'}
 def run(*cmd,check=True):
@@ -41,7 +43,9 @@ def r_bplf():
     d=tempfile.mkdtemp(prefix='bplf_')
     for y in range(2019,2028): save(f'https://bhopalliteraturefestival.com/event/blf-{y}/speakers',f'{d}/sp{y}.html')
     merge('bplf','python3',f'{T}/build_bhopal.py',d); shutil.rmtree(d,True)
-RECIPES={'blf':r_blf,'clf':r_clf,'koshala':r_koshala,'jlf':r_jlf,'hlf':r_hlf,'bplf':r_bplf}
+def r_wlf(): merge('wlf','python3',f'{T}/build_wlf.py')
+def r_mbifl(): merge('mbifl','python3',f'{T}/build_mbifl.py')
+RECIPES={'blf':r_blf,'clf':r_clf,'koshala':r_koshala,'jlf':r_jlf,'hlf':r_hlf,'bplf':r_bplf,'wlf':r_wlf,'mbifl':r_mbifl}
 # ---------- 3. dates ----------
 MON={m:i+1 for i,m in enumerate(['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'])}
 def mo(s): return MON.get(s[:3].lower())
@@ -86,7 +90,7 @@ def main():
     U=json.load(open(R+'/data/updates.json',encoding='utf8'))['festivals']
     if any(str(v.get('status','')).startswith('fetch') for v in U.values()):      # sites fail now and then: one more try before giving up
         import time; time.sleep(30); run('python3',f'{T}/check_updates.py',check=False); U=json.load(open(R+'/data/updates.json',encoding='utf8'))['festivals']
-    todo=[fid for fid,v in U.items() if fid in RECIPES and (v.get('not_in_app') or v.get('added')) and not str(v.get('status','')).startswith('fetch')]
+    todo=[fid for fid,v in U.items() if fid in RECIPES and (v.get('not_in_app') or v.get('added') or fid in FORCE) and not str(v.get('status','')).startswith('fetch')]
     for fid,v in U.items():
         if str(v.get('status','')).startswith('fetch'): TODO.append(f"{v.get('name',fid)}: {v.get('status')}")
         elif (v.get('not_in_app') or v.get('added')) and fid not in RECIPES: TODO.append(f"{v.get('name',fid)}: {len(v.get('not_in_app') or v.get('added') or [])} new names, no automatic recipe yet")
@@ -95,7 +99,9 @@ def main():
     print('speaker refresh planned for:',todo); print('date updates planned:',[(f['id'],fmt(*b)) for f,b in dch])
     if DRY: print('\nTO DO BY HAND:',*TODO,sep='\n- '); return
     for fid in todo:
-        try: RECIPES[fid](); CHANGED.add(fid); LOG.append(f"{fid}: new speakers added ({', '.join((U[fid].get('not_in_app') or U[fid].get('added'))[:6])}{'…' if len(U[fid].get('not_in_app') or [])>6 else ''})")
+        try:
+            RECIPES[fid](); CHANGED.add(fid); nn=(U[fid].get('not_in_app') or U[fid].get('added') or [])
+            LOG.append(f"{fid}: new speakers added ({', '.join(nn[:6])}{'…' if len(nn)>6 else ''})" if nn else f"{fid}: refreshed from the site (event is close)")
         except Exception as e: TODO.append(f"{fid}: automatic refresh failed ({type(e).__name__}); needs a person")
     for f,b in dch:
         old=f.get('dates'); f['start']=b[0].isoformat(); f['end']=b[1].isoformat(); f['dates']=fmt(*b); f.pop('tbc',None); CHANGED.add(f['id'])
