@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-15T21:47Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Ambarish Satwik",
+   "Manika Berry Asgaonkar",
+   "Pragya Tiwari",
+   "Sayari Debnath",
+   "Shubhajit Roy",
+   "Subroto Chattopadhyay",
+   "Sudipto Mundle"
+  ],
+  "removed": [],
+  "count": 362
+ },
+ {
+  "date": "2026-12-15T21:47Z",
+  "id": "wlf",
+  "name": "Wayanad",
+  "added": [
+   "K. Satchidanandan",
+   "Kalpatta Narayanan"
+  ],
+  "removed": [
+   "Neha Dixit",
+   "Urvashi"
+  ],
+  "count": 100
+ },
+ {
   "date": "2026-12-14T17:37Z",
   "id": "jlf",
   "name": "JLF",

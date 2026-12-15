@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T04:09Z",
+ "checked": "2026-12-15T21:47Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -57,12 +57,28 @@
   },
   "jlf": {
    "name": "JLF",
-   "count": 355,
+   "count": 362,
    "previous": 355,
-   "added": [],
+   "added": [
+    "Ambarish Satwik",
+    "Manika Berry Asgaonkar",
+    "Pragya Tiwari",
+    "Sayari Debnath",
+    "Shubhajit Roy",
+    "Subroto Chattopadhyay",
+    "Sudipto Mundle"
+   ],
    "removed": [],
-   "status": "ok",
-   "not_in_app": []
+   "status": "changed",
+   "not_in_app": [
+    "Ambarish Satwik",
+    "Manika Berry Asgaonkar",
+    "Pragya Tiwari",
+    "Sayari Debnath",
+    "Shubhajit Roy",
+    "Subroto Chattopadhyay",
+    "Sudipto Mundle"
+   ]
   },
   "hlf": {
    "name": "HLF",
@@ -84,21 +100,29 @@
   },
   "mbifl": {
    "name": "MBIFL",
-   "count": 73,
+   "count": 0,
    "previous": 73,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 73); snapshot kept",
    "not_in_app": []
   },
   "wlf": {
    "name": "Wayanad",
    "count": 100,
    "previous": 100,
-   "added": [],
-   "removed": [],
-   "status": "ok",
-   "not_in_app": []
+   "added": [
+    "K. Satchidanandan",
+    "Kalpatta Narayanan"
+   ],
+   "removed": [
+    "Neha Dixit",
+    "Urvashi"
+   ],
+   "status": "changed",
+   "not_in_app": [
+    "Ananthamurthy International School"
+   ]
   },
   "nlf": {
    "name": "Neev",
