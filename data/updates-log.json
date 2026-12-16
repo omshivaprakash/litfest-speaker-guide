@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-16T15:31Z",
+  "id": "wlf",
+  "name": "Wayanad",
+  "added": [
+   "R. Rajasree"
+  ],
+  "removed": [
+   "Santhosh George Kulangara",
+   "Sashi Kumar",
+   "Vinoy Thomas"
+  ],
+  "count": 98
+ },
+ {
   "date": "2026-12-16T13:32Z",
   "id": "jlf",
   "name": "JLF",

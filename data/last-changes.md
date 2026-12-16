@@ -1,7 +1,5 @@
-Speaker lists changed on the festivals' sites (checked 2026-12-16T13:32Z):
+Speaker lists changed on the festivals' sites (checked 2026-12-16T15:31Z):
 
-- **JLF**: 6 added (Alok Sama, Amrit Mathur, Bharat Joshi, Iqbal Chand Malhotra, Nicolas Berggruen, Priya Agarwal), 3 removed (Nicholas Berggruen, Priya Aggarwal, Rudrangshu Mukherjee)
+- **Wayanad**: 1 added (R. Rajasree), 3 removed (Santhosh George Kulangara, Sashi Kumar, Vinoy Thomas)
 
 Names live on the sites but not yet in the app:
-- JLF: 6
-- Bhopal: 54
