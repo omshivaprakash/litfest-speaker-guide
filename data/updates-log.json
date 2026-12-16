@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-16T13:32Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Alok Sama",
+   "Amrit Mathur",
+   "Bharat Joshi",
+   "Iqbal Chand Malhotra",
+   "Nicolas Berggruen",
+   "Priya Agarwal"
+  ],
+  "removed": [
+   "Nicholas Berggruen",
+   "Priya Aggarwal",
+   "Rudrangshu Mukherjee"
+  ],
+  "count": 365
+ },
+ {
   "date": "2026-12-15T23:53Z",
   "id": "mbifl",
   "name": "MBIFL",

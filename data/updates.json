@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-16T00:33Z",
+ "checked": "2026-12-16T13:32Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
-   "count": 0,
+   "count": 27,
    "previous": 27,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 27); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "mlf": {
@@ -21,20 +21,20 @@
   },
   "koshala": {
    "name": "Koshala",
-   "count": 0,
+   "count": 56,
    "previous": 56,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 56); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "ailf": {
    "name": "Ahmedabad",
-   "count": 0,
+   "count": 66,
    "previous": 66,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 66); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "shillong": {
@@ -48,21 +48,39 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 0,
+   "count": 304,
    "previous": 304,
-   "added": [],
-   "removed": [],
-   "status": "fetch problem: source returned 0 names (was 304); snapshot kept",
-   "not_in_app": []
-  },
-  "jlf": {
-   "name": "JLF",
-   "count": 362,
-   "previous": 362,
    "added": [],
    "removed": [],
    "status": "ok",
    "not_in_app": []
+  },
+  "jlf": {
+   "name": "JLF",
+   "count": 365,
+   "previous": 362,
+   "added": [
+    "Alok Sama",
+    "Amrit Mathur",
+    "Bharat Joshi",
+    "Iqbal Chand Malhotra",
+    "Nicolas Berggruen",
+    "Priya Agarwal"
+   ],
+   "removed": [
+    "Nicholas Berggruen",
+    "Priya Aggarwal",
+    "Rudrangshu Mukherjee"
+   ],
+   "status": "changed",
+   "not_in_app": [
+    "Alok Sama",
+    "Amrit Mathur",
+    "Bharat Joshi",
+    "Iqbal Chand Malhotra",
+    "Nicolas Berggruen",
+    "Priya Agarwal"
+   ]
   },
   "hlf": {
    "name": "HLF",
@@ -84,11 +102,11 @@
   },
   "mbifl": {
    "name": "MBIFL",
-   "count": 75,
+   "count": 0,
    "previous": 75,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 75); snapshot kept",
    "not_in_app": []
   },
   "wlf": {
@@ -111,12 +129,67 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 0,
+   "count": 144,
    "previous": 144,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 144); snapshot kept",
-   "not_in_app": []
+   "status": "ok",
+   "not_in_app": [
+    "Ambreen Khan",
+    "Asad Rahmani",
+    "Ashok Jamnani",
+    "Ashutosh Dubey",
+    "Ashwajeet Garg",
+    "Bhaskar Indrakanti",
+    "Binod Kumar Mishra",
+    "Budr Wasti",
+    "Cheyenne Olivier",
+    "Claudia Ciesla",
+    "Danish Iqbal",
+    "Deepak Singh Tomar",
+    "Diwakar Shukla",
+    "Gen Manvendra Singh",
+    "Getty Hesse",
+    "Gopa Pandey",
+    "Huzoor Choudhry",
+    "Jyoti Ratre",
+    "Kaneez Razavi",
+    "Kartikeya Vajpai",
+    "Kiran Bedi",
+    "Madan Sabnavis",
+    "Manoj Shrivastava",
+    "Manu Shrivastava",
+    "Mukul Kulshrestha",
+    "Neelam Saxena Chandra",
+    "Neha Shrivastava",
+    "Nusrat Mehdi",
+    "O P Rawat",
+    "P K Dash",
+    "Prabhat Poddar",
+    "Prashasti Dubey",
+    "Priyani Vani Panditt",
+    "Purabi Shridhar",
+    "Rachita Ramya",
+    "Rajeev Mishra",
+    "Rajesh Gopal",
+    "Rashmi Bhargava",
+    "Rashmi Narzary",
+    "Rene Singh",
+    "Renu Tiwari",
+    "Rolii Agrawal",
+    "Saket Badola",
+    "Saloni Sidana",
+    "Sanghita Singh",
+    "Santosh Choubey",
+    "Seema Verma",
+    "Shalini Mahajan",
+    "Shivakant Bajpai",
+    "SP Yadav",
+    "Subimal Bhattacharjee",
+    "Tejaswi Naik",
+    "Vincent Robin-Gazsity",
+    "Vinita Dhondhiyal Bhatnagar"
+   ]
   },
   "klm": {
    "name": "KLM",
@@ -147,11 +220,11 @@
   },
   "galf": {
    "name": "GALF",
-   "count": 0,
+   "count": 28,
    "previous": 28,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 28); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "ddlf": {
