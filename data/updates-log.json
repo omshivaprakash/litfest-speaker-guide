@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-15T23:53Z",
+  "id": "mbifl",
+  "name": "MBIFL",
+  "added": [
+   "Indu Menon",
+   "P.K. Rajasekharan",
+   "Santhosh Aechikkanam"
+  ],
+  "removed": [
+   "Santhosh Echikkanam"
+  ],
+  "count": 75
+ },
+ {
   "date": "2026-12-15T21:47Z",
   "id": "jlf",
   "name": "JLF",
