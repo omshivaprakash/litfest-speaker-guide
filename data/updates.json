@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T08:03Z",
+ "checked": "2026-12-17T08:33Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -111,11 +111,13 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 147,
+   "count": 148,
    "previous": 147,
-   "added": [],
+   "added": [
+    "Lokendra Thakkar"
+   ],
    "removed": [],
-   "status": "ok",
+   "status": "changed",
    "not_in_app": [
     "Ambreen Khan",
     "Archana Bhatnagar",
@@ -139,6 +141,7 @@
     "Kaneez Razavi",
     "Kartikeya Vajpai",
     "Kiran Bedi",
+    "Lokendra Thakkar",
     "Madan Sabnavis",
     "Manik Kaur",
     "Manoj Shrivastava",
