@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-17T07:44Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Ankur Paliwal",
+   "Keshav Suri",
+   "Nayanima Basu",
+   "Srikant Kesnur"
+  ],
+  "removed": [],
+  "count": 369
+ },
+ {
+  "date": "2026-12-17T07:44Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Archana Bhatnagar",
+   "Manik Kaur",
+   "Vivek Kumar"
+  ],
+  "removed": [],
+  "count": 147
+ },
+ {
   "date": "2026-12-16T15:31Z",
   "id": "wlf",
   "name": "Wayanad",
