@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T10:55Z",
+ "checked": "2026-12-17T18:36Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -57,8 +57,8 @@
   },
   "jlf": {
    "name": "JLF",
-   "count": 372,
-   "previous": 372,
+   "count": 370,
+   "previous": 370,
    "added": [],
    "removed": [],
    "status": "ok",

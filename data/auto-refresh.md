@@ -1,7 +1,7 @@
-Automatic refresh 2026-12-17 10:55Z
+Automatic refresh 2026-12-17 18:36Z
 
 Changed:
-- jlf: new speakers added (Meera Nair, Pratim Ranjan Bose, Vaseem Ahmed Dehlvi)
+- wlf: refreshed from the site (event is close)
 - bplf: new speakers added (Ambreen Khan, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey, Ashwajeet Garg…)
 
 Needs a person:
