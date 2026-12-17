@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T08:33Z",
+ "checked": "2026-12-17T10:55Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -57,8 +57,8 @@
   },
   "jlf": {
    "name": "JLF",
-   "count": 369,
-   "previous": 369,
+   "count": 372,
+   "previous": 372,
    "added": [],
    "removed": [],
    "status": "ok",
@@ -112,12 +112,10 @@
   "bplf": {
    "name": "Bhopal",
    "count": 148,
-   "previous": 147,
-   "added": [
-    "Lokendra Thakkar"
-   ],
+   "previous": 148,
+   "added": [],
    "removed": [],
-   "status": "changed",
+   "status": "ok",
    "not_in_app": [
     "Ambreen Khan",
     "Archana Bhatnagar",
