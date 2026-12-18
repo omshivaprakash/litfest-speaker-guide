@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-18T07:10Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Javed Akhtar",
+   "M. Salman Khan",
+   "Manpreet Vohra",
+   "Vir Sanghvi"
+  ],
+  "removed": [
+   "H.E Manpreet Vohra"
+  ],
+  "count": 373
+ },
+ {
+  "date": "2026-12-18T07:10Z",
+  "id": "mbifl",
+  "name": "MBIFL",
+  "added": [
+   "Babu Abraham",
+   "Kanimol",
+   "S. Hussain Zaidi",
+   "Shihabuddin Poythumkadavu"
+  ],
+  "removed": [
+   "Hussain Zaidi"
+  ],
+  "count": 78
+ },
+ {
+  "date": "2026-12-18T07:10Z",
+  "id": "wlf",
+  "name": "Wayanad",
+  "added": [
+   "Nayanathara N. G."
+  ],
+  "removed": [
+   "Nayanathara M. G."
+  ],
+  "count": 98
+ },
+ {
   "date": "2026-12-17T18:26Z",
   "id": "jlf",
   "name": "JLF",
