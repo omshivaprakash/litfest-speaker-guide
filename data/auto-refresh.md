@@ -1,8 +1,8 @@
-Automatic refresh 2026-12-18 10:27Z
+Automatic refresh 2026-12-18 18:28Z
 
 Changed:
-- jlf: new speakers added (Margit Walsø, Vice Admiral Anup Singh)
-- wlf: new speakers added (Abdul Salam, Ajayakumar, Aleena, Alex Ozhukayil, Allen Rintoul, Allwyn Kent…)
+- jlf: new speakers added (Lorenzo Marsili, Navneet Munot, Prashant Agrawal, Shinjini Kumar)
+- wlf: refreshed from the site (event is close)
 - bplf: new speakers added (Ambreen Khan, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey, Ashwajeet Garg…)
 
 Needs a person:
