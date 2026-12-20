@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T08:01Z",
+ "checked": "2026-12-20T07:11Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -111,8 +111,8 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 148,
-   "previous": 148,
+   "count": 149,
+   "previous": 149,
    "added": [],
    "removed": [],
    "status": "ok",
@@ -164,6 +164,7 @@
     "Rolii Agrawal",
     "Saket Badola",
     "Saloni Sidana",
+    "Sandhya Agarwal",
     "Sanghita Singh",
     "Santosh Choubey",
     "Seema Verma",

@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-20T07:03Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Sandhya Agarwal"
+  ],
+  "removed": [],
+  "count": 149
+ },
+ {
   "date": "2026-12-18T18:07Z",
   "id": "jlf",
   "name": "JLF",
