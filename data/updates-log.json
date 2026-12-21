@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-21T08:12Z",
+  "id": "galf",
+  "name": "GALF",
+  "added": [],
+  "removed": [
+   "Ajay Kamalakaran",
+   "Anindita Ghose",
+   "Gabriela",
+   "Shehnab Sahin"
+  ],
+  "count": 24
+ },
+ {
+  "date": "2026-12-21T07:51Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Nitin Garg"
+  ],
+  "removed": [],
+  "count": 378
+ },
+ {
+  "date": "2026-12-21T07:51Z",
+  "id": "hlf",
+  "name": "HLF",
+  "added": [],
+  "removed": [
+   "Cónal Creedon",
+   "David Shulman",
+   "Esther David",
+   "Frank Smith"
+  ],
+  "count": 210
+ },
+ {
   "date": "2026-12-20T07:03Z",
   "id": "bplf",
   "name": "Bhopal",

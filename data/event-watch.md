@@ -1,3 +1,3 @@
-Event watch 2026-12-20
+Event watch 2026-12-21
 
-- Wayanad Literature Festival (on now): day 2 of the event, 19–23 Dec 2026. refreshed from its site automatically. Site: https://wlfwayanad.com/
+- Wayanad Literature Festival (on now): day 3 of the event, 19–23 Dec 2026. refreshed from its site automatically. Site: https://wlfwayanad.com/

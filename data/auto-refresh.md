@@ -1,9 +1,12 @@
-Automatic refresh 2026-12-20 09:52Z
+Automatic refresh 2026-12-21 08:13Z
 
 Changed:
+- jlf: new speakers added (Nitin Garg)
+- wlf: refreshed from the site (event is close)
 - bplf: new speakers added (Ambreen Khan, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey, Ashwajeet Garg…)
 
 Needs a person:
+- Koshala: fetch problem: source returned 0 names (was 56); snapshot kept
 - KLF: fetch problem: source returned 0 names (was 495); snapshot kept
 - MBIFL: fetch problem: source returned 0 names (was 78); snapshot kept
 - KLM: the site shows 23–27 Jan 2027 once only, so it was not applied. Check by hand.
