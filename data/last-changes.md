@@ -1,6 +1,6 @@
-Speaker lists changed on the festivals' sites (checked 2026-12-21T08:12Z):
+Speaker lists changed on the festivals' sites (checked 2026-12-21T09:05Z):
 
-- **GALF**: 0 added, 4 removed (Ajay Kamalakaran, Anindita Ghose, Gabriela, Shehnab Sahin)
+- **MBIFL**: 3 added (Dr. V. P. Gangadharan, Jisa Jose, Sheela Tomy)
 
 Names live on the sites but not yet in the app:
-- Bhopal: 59
+- MBIFL: 3
