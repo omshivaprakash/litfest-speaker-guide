@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T08:52Z",
+ "checked": "2026-12-23T19:44Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -21,11 +21,11 @@
   },
   "koshala": {
    "name": "Koshala",
-   "count": 56,
+   "count": 0,
    "previous": 56,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 56); snapshot kept",
    "not_in_app": []
   },
   "ailf": {
