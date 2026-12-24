@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-24T08:57Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Ujan Dutta"
+  ],
+  "removed": [],
+  "count": 389
+ },
+ {
+  "date": "2026-12-24T08:57Z",
+  "id": "mbifl",
+  "name": "MBIFL",
+  "added": [
+   "Ambikasuthan Mangad",
+   "Ashtamoorthi",
+   "Balachandra Menon",
+   "Kanayi Kunhiraman",
+   "Sara Joseph",
+   "V. J. James"
+  ],
+  "removed": [
+   "N S Madhavan",
+   "Sarah Joseph"
+  ],
+  "count": 85
+ },
+ {
   "date": "2026-12-23T07:49Z",
   "id": "jlf",
   "name": "JLF",
