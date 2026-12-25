@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T11:17Z",
+ "checked": "2026-12-25T08:19Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -12,11 +12,11 @@
   },
   "mlf": {
    "name": "Mysuru",
-   "count": 110,
+   "count": 0,
    "previous": 110,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 110); snapshot kept",
    "not_in_app": []
   },
   "koshala": {
@@ -48,11 +48,11 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 304,
+   "count": 0,
    "previous": 304,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 304); snapshot kept",
    "not_in_app": []
   },
   "jlf": {
@@ -102,11 +102,11 @@
   },
   "nlf": {
    "name": "Neev",
-   "count": 70,
+   "count": 0,
    "previous": 70,
    "added": [],
    "removed": [],
-   "status": "ok",
+   "status": "fetch problem: source returned 0 names (was 70); snapshot kept",
    "not_in_app": []
   },
   "bplf": {
@@ -175,6 +175,7 @@
     "Tejaswi Naik",
     "Vincent Robin-Gazsity",
     "Vinita Dhondhiyal Bhatnagar",
+    "Vinitha",
     "Vivek Kumar"
    ]
   },

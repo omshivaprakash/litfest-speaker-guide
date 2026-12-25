@@ -1,3 +1,3 @@
-Event watch 2026-12-23
+Event watch 2026-12-25
 
-- Wayanad Literature Festival (on now): day 5 of the event, 19–23 Dec 2026. refreshed from its site automatically. Site: https://wlfwayanad.com/
+- Hyderabad Literary Festival (week ahead): starts in 7 days, Jan 2027, dates to be confirmed. refreshed from its site automatically. Site: https://hydlitfest.org/

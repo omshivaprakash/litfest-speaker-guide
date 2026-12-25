@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-25T08:04Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Vinitha"
+  ],
+  "removed": [
+   "Vinitha Ramachandani"
+  ],
+  "count": 149
+ },
+ {
   "date": "2026-12-24T10:57Z",
   "id": "jlf",
   "name": "JLF",
