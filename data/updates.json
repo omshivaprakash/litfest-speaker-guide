@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T08:19Z",
+ "checked": "2026-12-25T09:08Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -12,11 +12,11 @@
   },
   "mlf": {
    "name": "Mysuru",
-   "count": 0,
+   "count": 110,
    "previous": 110,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 110); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "koshala": {
@@ -48,11 +48,11 @@
   },
   "blf": {
    "name": "BLF",
-   "count": 0,
+   "count": 304,
    "previous": 304,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 304); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "jlf": {
@@ -102,11 +102,11 @@
   },
   "nlf": {
    "name": "Neev",
-   "count": 0,
+   "count": 70,
    "previous": 70,
    "added": [],
    "removed": [],
-   "status": "fetch problem: source returned 0 names (was 70); snapshot kept",
+   "status": "ok",
    "not_in_app": []
   },
   "bplf": {
