@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-26T10:39Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Aniruddha Haldar",
+   "Anjali J. Dhamal",
+   "Naveen Choudhary",
+   "Palanivel Thiaga Rajan",
+   "Rajneesh Bhandari",
+   "Song Bing"
+  ],
+  "removed": [
+   "Anjali Dhamal",
+   "Bing Song",
+   "Naveen Chaudhari"
+  ],
+  "count": 395
+ },
+ {
   "date": "2026-12-26T07:48Z",
   "id": "bplf",
   "name": "Bhopal",

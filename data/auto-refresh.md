@@ -1,7 +1,7 @@
-Automatic refresh 2026-12-26 08:04Z
+Automatic refresh 2026-12-26 10:57Z
 
 Changed:
-- hlf: refreshed from the site (event is close)
+- jlf: new speakers added (Aniruddha Haldar, Anjali J. Dhamal, Naveen Choudhary, Palanivel Thiaga Rajan, Rajneesh Bhandari, Song Bing)
 - bplf: new speakers added (Ambreen Khan, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey, Ashwajeet Garg…)
 
 Needs a person:
