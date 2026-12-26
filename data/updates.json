@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T09:08Z",
+ "checked": "2026-12-26T08:04Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -111,8 +111,8 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 149,
-   "previous": 149,
+   "count": 148,
+   "previous": 148,
    "added": [],
    "removed": [],
    "status": "ok",
@@ -170,6 +170,7 @@
     "Seema Verma",
     "Shalini Mahajan",
     "Shivakant Bajpai",
+    "Shubhanshu Shukla",
     "SP Yadav",
     "Subimal Bhattacharjee",
     "Tejaswi Naik",

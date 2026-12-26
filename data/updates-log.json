@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-26T07:48Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Shubhanshu Shukla"
+  ],
+  "removed": [
+   "Jaspreet Bindra",
+   "Tilak Devasher"
+  ],
+  "count": 148
+ },
+ {
   "date": "2026-12-25T08:04Z",
   "id": "bplf",
   "name": "Bhopal",
