@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T09:55Z",
+ "checked": "2026-12-28T12:49Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -57,18 +57,12 @@
   },
   "jlf": {
    "name": "JLF",
-   "count": 397,
-   "previous": 395,
-   "added": [
-    "Kevin Missal",
-    "Shruti Chakravarty"
-   ],
+   "count": 398,
+   "previous": 398,
+   "added": [],
    "removed": [],
-   "status": "changed",
-   "not_in_app": [
-    "Kevin Missal",
-    "Shruti Chakravarty"
-   ]
+   "status": "ok",
+   "not_in_app": []
   },
   "hlf": {
    "name": "HLF",
