@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T12:49Z",
+ "checked": "2026-12-29T09:42Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -59,10 +59,19 @@
    "name": "JLF",
    "count": 398,
    "previous": 398,
-   "added": [],
-   "removed": [],
-   "status": "ok",
-   "not_in_app": []
+   "added": [
+    "Andrea Anastasio",
+    "Shunali Khullar Shroff"
+   ],
+   "removed": [
+    "Shunali Shroff",
+    "Vali Nasr"
+   ],
+   "status": "changed",
+   "not_in_app": [
+    "Andrea Anastasio",
+    "Shunali Khullar Shroff"
+   ]
   },
   "hlf": {
    "name": "HLF",
@@ -111,13 +120,25 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 148,
+   "count": 149,
    "previous": 148,
-   "added": [],
-   "removed": [],
-   "status": "ok",
+   "added": [
+    "Amrita Cheema",
+    "Gunjan Chaudhary",
+    "Manu Srivastava",
+    "S P Yadav",
+    "Vinita Bhatnagar"
+   ],
+   "removed": [
+    "Manu Shrivastava",
+    "Meera Dass",
+    "SP Yadav",
+    "Vinita Dhondhiyal Bhatnagar"
+   ],
+   "status": "changed",
    "not_in_app": [
     "Ambreen Khan",
+    "Amrita Cheema",
     "Archana Bhatnagar",
     "Asad Rahmani",
     "Ashok Jamnani",
@@ -134,6 +155,7 @@
     "Gen Manvendra Singh",
     "Getty Hesse",
     "Gopa Pandey",
+    "Gunjan Chaudhary",
     "Huzoor Choudhry",
     "Jyoti Ratre",
     "Kaneez Razavi",
@@ -143,7 +165,7 @@
     "Madan Sabnavis",
     "Manik Kaur",
     "Manoj Shrivastava",
-    "Manu Shrivastava",
+    "Manu Srivastava",
     "Mukul Kulshrestha",
     "Neelam Saxena Chandra",
     "Neha Shrivastava",
@@ -162,6 +184,7 @@
     "Rene Singh",
     "Renu Tiwari",
     "Rolii Agrawal",
+    "S P Yadav",
     "Saket Badola",
     "Saloni Sidana",
     "Sandhya Agarwal",
@@ -171,11 +194,10 @@
     "Shalini Mahajan",
     "Shivakant Bajpai",
     "Shubhanshu Shukla",
-    "SP Yadav",
     "Subimal Bhattacharjee",
     "Tejaswi Naik",
     "Vincent Robin-Gazsity",
-    "Vinita Dhondhiyal Bhatnagar",
+    "Vinita Bhatnagar",
     "Vinitha",
     "Vivek Kumar"
    ]

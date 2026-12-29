@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-29T09:42Z",
+  "id": "jlf",
+  "name": "JLF",
+  "added": [
+   "Andrea Anastasio",
+   "Shunali Khullar Shroff"
+  ],
+  "removed": [
+   "Shunali Shroff",
+   "Vali Nasr"
+  ],
+  "count": 398
+ },
+ {
+  "date": "2026-12-29T09:42Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [
+   "Amrita Cheema",
+   "Gunjan Chaudhary",
+   "Manu Srivastava",
+   "S P Yadav",
+   "Vinita Bhatnagar"
+  ],
+  "removed": [
+   "Manu Shrivastava",
+   "Meera Dass",
+   "SP Yadav",
+   "Vinita Dhondhiyal Bhatnagar"
+  ],
+  "count": 149
+ },
+ {
   "date": "2026-12-28T12:31Z",
   "id": "jlf",
   "name": "JLF",
