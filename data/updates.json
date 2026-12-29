@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T09:42Z",
+ "checked": "2026-12-29T12:01Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -59,19 +59,10 @@
    "name": "JLF",
    "count": 398,
    "previous": 398,
-   "added": [
-    "Andrea Anastasio",
-    "Shunali Khullar Shroff"
-   ],
-   "removed": [
-    "Shunali Shroff",
-    "Vali Nasr"
-   ],
-   "status": "changed",
-   "not_in_app": [
-    "Andrea Anastasio",
-    "Shunali Khullar Shroff"
-   ]
+   "added": [],
+   "removed": [],
+   "status": "ok",
+   "not_in_app": []
   },
   "hlf": {
    "name": "HLF",
@@ -121,21 +112,10 @@
   "bplf": {
    "name": "Bhopal",
    "count": 149,
-   "previous": 148,
-   "added": [
-    "Amrita Cheema",
-    "Gunjan Chaudhary",
-    "Manu Srivastava",
-    "S P Yadav",
-    "Vinita Bhatnagar"
-   ],
-   "removed": [
-    "Manu Shrivastava",
-    "Meera Dass",
-    "SP Yadav",
-    "Vinita Dhondhiyal Bhatnagar"
-   ],
-   "status": "changed",
+   "previous": 149,
+   "added": [],
+   "removed": [],
+   "status": "ok",
    "not_in_app": [
     "Ambreen Khan",
     "Amrita Cheema",

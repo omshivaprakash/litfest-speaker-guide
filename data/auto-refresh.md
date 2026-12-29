@@ -1,8 +1,8 @@
-Automatic refresh 2026-12-28 12:49Z
+Automatic refresh 2026-12-29 12:01Z
 
 Changed:
-- jlf: new speakers added (Ankit Baldi, Kevin Missal, Shruti Chakravarty)
-- bplf: new speakers added (Ambreen Khan, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey, Ashwajeet Garg…)
+- jlf: new speakers added (Andrea Anastasio, Shunali Khullar Shroff)
+- bplf: new speakers added (Ambreen Khan, Amrita Cheema, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey…)
 
 Needs a person:
 - KLF: fetch problem: source returned 0 names (was 495); snapshot kept
