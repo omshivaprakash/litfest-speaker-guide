@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-30T08:36Z",
+  "id": "bplf",
+  "name": "Bhopal",
+  "added": [],
+  "removed": [
+   "Vinita Bhatnagar"
+  ],
+  "count": 148
+ },
+ {
   "date": "2026-12-29T09:42Z",
   "id": "jlf",
   "name": "JLF",

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T12:01Z",
+ "checked": "2026-12-30T08:52Z",
  "festivals": {
   "clf": {
    "name": "Chandigarh",
@@ -111,8 +111,8 @@
   },
   "bplf": {
    "name": "Bhopal",
-   "count": 149,
-   "previous": 149,
+   "count": 148,
+   "previous": 148,
    "added": [],
    "removed": [],
    "status": "ok",
@@ -177,7 +177,6 @@
     "Subimal Bhattacharjee",
     "Tejaswi Naik",
     "Vincent Robin-Gazsity",
-    "Vinita Bhatnagar",
     "Vinitha",
     "Vivek Kumar"
    ]

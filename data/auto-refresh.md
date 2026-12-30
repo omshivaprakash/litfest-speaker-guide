@@ -1,7 +1,7 @@
-Automatic refresh 2026-12-29 12:01Z
+Automatic refresh 2026-12-30 08:52Z
 
 Changed:
-- jlf: new speakers added (Andrea Anastasio, Shunali Khullar Shroff)
+- hlf: refreshed from the site (event is close)
 - bplf: new speakers added (Ambreen Khan, Amrita Cheema, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey…)
 
 Needs a person:
