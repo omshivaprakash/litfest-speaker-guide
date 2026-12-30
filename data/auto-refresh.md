@@ -1,7 +1,7 @@
-Automatic refresh 2026-12-30 08:52Z
+Automatic refresh 2026-12-30 11:37Z
 
 Changed:
-- hlf: refreshed from the site (event is close)
+- jlf: new speakers added (Kiran Kulkarni)
 - bplf: new speakers added (Ambreen Khan, Amrita Cheema, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey…)
 
 Needs a person:
