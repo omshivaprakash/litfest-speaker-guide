@@ -1,12 +1,11 @@
-Automatic refresh 2026-12-31 08:50Z
+Automatic refresh 2026-12-31 11:45Z
 
 Changed:
-- hlf: refreshed from the site (event is close)
 - bplf: new speakers added (Ambreen Khan, Amrita Cheema, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey…)
 
 Needs a person:
 - KLF: fetch problem: source returned 0 names (was 495); snapshot kept
-- MBIFL: fetch problem: source returned 0 names (was 85); snapshot kept
+- MBIFL: fetch problem: source returned 0 names (was 267); snapshot kept
 - BLF: the site shows 4–5 Dec 2027 once only, so it was not applied. Check by hand.
 - KLM: the site shows 23–27 Jan 2027 once only, so it was not applied. Check by hand.
 - Nalanda: the site shows 9–10 May 2027 once only, so it was not applied. Check by hand.
