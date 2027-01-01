@@ -2,6 +2,9 @@ festival_id,name,short_name,status,city,state,country,official_site,next_edition
 blf,Bangalore Literature Festival,BLF,live,Bengaluru,Karnataka,India,https://bangaloreliteraturefestival.org/,2026-12-11,2026-12-13,2012,2025
 sjm,Samajamukhi Sahitya Sammelana,Samajamukhi,live,Bengaluru,Karnataka,India,https://samajamukhi.com/,2026-11-28,2026-11-29,,
 jn,Jananudi,Jananudi,live,Mangaluru,Karnataka,India,,2026-11-28,2026-11-29,,
+greenlit,Green Literature Festival,Green Lit Fest,live,Bengaluru,Karnataka,India,https://greenlitfest.com/,2026-12-05,2026-12-05,,
+hortus,Manorama Hortus,Hortus,live,Kochi,Kerala,India,https://www.manoramahortus.com/,2026-12-03,2026-12-06,2026,2026
+mlrlf,Mangaluru Lit Fest,Mangaluru,live,Mangaluru,Karnataka,India,https://mlrlitfest.org/,2026-01-10,2026-01-11,,
 jsw,JSW Sahitya Habba,JSW Habba,live,Toranagallu,Karnataka,India,,2026-11-28,2026-11-29,,
 tll,Literature Live! The Mumbai LitFest,Lit Live,live,Mumbai,Maharashtra,India,https://www.litlive.in/,2026-10-23,2026-10-25,2024,2025
 klm,Kolkata Literary Meet,KLM,live,Kolkata,West Bengal,India,https://kolkatalitmeet.in/2026/,2026-01-22,2026-01-26,2023,2025
@@ -40,3 +43,8 @@ glf,Galle Literary Festival,Galle,soon,Galle,Southern Province,Sri Lanka,https:/
 eibf,Edinburgh International Book Festival,Edinburgh,soon,Edinburgh,Scotland,United Kingdom,https://www.edbookfest.co.uk/,,,,
 hay,Hay Festival (Hay-on-Wye),Hay,soon,Hay-on-Wye,Wales,United Kingdom,https://www.hayfestival.com/,2027-05-27,2027-06-06,,
 hayww,Hay Festival Winter Weekend,Hay Winter,live,Hay-on-Wye,Wales,United Kingdom,https://www.hayfestival.com/winter-weekend/home,2026-11-26,2026-11-29,,
+lhlitfest,Lit Fest (Lighthouse Writers Workshop),Lighthouse Lit Fest,soon,Denver,Colorado,United States,https://lighthousewriters.org/content/lit-fest-2025,,,,
+kenyonlit,Kenyon Lit Fest,Kenyon Lit Fest,soon,Gambier,Ohio,United States,https://www.kenyon.edu/events/kenyon-litfest/2026-04-11,,,,
+gmbf,Green Mountain Book Festival,Green Mountain,soon,Burlington,Vermont,United States,,,,,
+alf,Amaravati Literature Festival,Amaravati,soon,Amaravati,Andhra Pradesh,India,https://www.srmap.edu.in/alf,,,,
+jashnrekhta,Jashn-e-Rekhta (Rekhta Foundation),Jashn-e-Rekhta,soon,New Delhi,Delhi,India,https://jashnerekhta.org,2027-01-29,2027-01-31,,
