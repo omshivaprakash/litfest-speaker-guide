@@ -1,7 +1,8 @@
-Automatic refresh 2026-12-31 11:45Z
+Automatic refresh 2027-01-01 09:09Z
 
 Changed:
-- bplf: new speakers added (Ambreen Khan, Amrita Cheema, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani, Ashutosh Dubey…)
+- hlf: refreshed from the site (event is close)
+- bplf: new speakers added (Aditi Garg, Ambreen Khan, Amrita Cheema, Archana Bhatnagar, Asad Rahmani, Ashok Jamnani…)
 
 Needs a person:
 - KLF: fetch problem: source returned 0 names (was 495); snapshot kept
